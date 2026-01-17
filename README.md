@@ -57,9 +57,17 @@ Chinese and Taiwanese matcha brands
 
 Traditional Japanese matcha producers
 
+- [Aiya](https://www.aiya-matcha.com/) - World's largest matcha producer
 - [Fukujuen](https://www.fukujuen-tea.com/) - Uji tea since 1790
+- [Ippodo Tea](https://www.ippodo-tea.co.jp/en) - Kyoto tea house since 1717
+- [Ito En](https://www.itoen.com/) - Japan's largest tea company
 - [Kyo Hayashiya](https://kyohayashiyamatcha.com/) - Premium Uji matcha since 1753
+- [Maiko Tea](https://maikotea.jp/) - Premium ceremonial matcha
+- [Marukyu Koyamaen](https://www.marukyu-koyamaen.co.jp/english) - Premium Uji producer since 1688
+- [Nakamura Tokichi](https://www.tokichi.jp/english) - Uji tea since 1854
+- [Nishio Matcha](https://nishiomatcha.com/) - Aichi prefecture matcha
 - [Ocha & Co.](https://www.ochaandco.com/) - First flush Kyoto Uji matcha
+- [Shogyokuen](https://shogyokuen.co.jp/en) - Award-winning Uji matcha
 - [Tsuen Tea](https://www.tsuentea.com/) - World's oldest tea house (1160)
 - [Ujido](https://ujido.com/) - 185+ years Uji expertise
 
@@ -67,9 +75,16 @@ Traditional Japanese matcha producers
 
 Western matcha brands and importers
 
+- [Breakaway Matcha](https://www.breakawaymatcha.com/) - Super-premium matcha
 - [Ceremonial Matcha](https://ceremonial-matcha.com/) - Premium ceremonial grade
+- [Chamberlain Coffee Matcha](https://chamberlaincoffee.com/collections/matcha) - Emma Chamberlain's matcha line
+- [Cuzen Matcha](https://cuzenmatcha.com/) - Fresh-ground matcha machine
+- [DoMatcha](https://domatcha.com/) - Organic Japanese matcha
 - [Encha](https://encha.com/) - Organic Uji matcha, US-based
+- [Golde](https://golde.co/collections/matcha) - Wellness matcha blends
 - [Jade Leaf](https://jadeleafmatcha.com/) - Popular US organic brand
+- [MatchaBar](https://matchabar.co/) - Brooklyn-based matcha brand
+- [Midori Spring](https://midorispring.com/) - Organic ceremonial grade
 - [Pique Tea](https://piquetea.com/) - Instant matcha crystals
 
 ## Community
@@ -189,6 +204,7 @@ Buy directly from matcha producers
 Multi-seller platforms
 
 - [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) - Multi-seller matcha marketplace
+- [Best Matcha](https://best-matcha.com) - Specialized matcha marketplace
 - [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) - Auction and fixed-price matcha
 - [Rakuten](https://www.rakuten.co.jp/) - Japanese marketplace
 
