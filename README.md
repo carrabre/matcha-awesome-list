@@ -258,7 +258,6 @@ Discussion forums and review sites
 
 - [Steepster](https://steepster.com) 📋 - Tea review platform
 - [TeaChat](https://teachat.com) 📋 - Long-running tea forum
-- [TeaChat](https://www.teachat.com) 📋 - Long-running tea discussion forum
 - [TeaForum.org](https://www.teaforum.org) 📋 - In-depth tea discussion forum for knowledge sharing
 
 ### Reddit
