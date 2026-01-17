@@ -2,7 +2,7 @@
   "name": "awesome-list",
   "type": "module",
   "scripts": {
-    "generate": "tsx src/generate.ts",
+    "generate": "tsx src/gen/index.ts",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio"
   },

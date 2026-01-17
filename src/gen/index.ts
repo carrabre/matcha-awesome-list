@@ -1,8 +1,7 @@
 import { readFileSync, writeFileSync } from "fs";
 import { execSync } from "child_process";
 import { eq, isNull, isNotNull } from "drizzle-orm";
-import { db } from "../db/index.js";
-import { tags, resources, tagResources } from "../db/schema.js";
+import { db, tags, resources, tagResources } from "../db/index.js";
 
 function getRepoSlug(): string {
   try {
@@ -110,7 +109,7 @@ function main() {
   const content = renderContent(tree);
   const repo = getRepoSlug();
 
-  const template = readFileSync("template.md", "utf-8");
+  const template = readFileSync(new URL("template.md", import.meta.url), "utf-8");
   const readme = template
     .replace(/\{\{REPO\}\}/g, repo)
     .replace("{{TOC}}", toc)

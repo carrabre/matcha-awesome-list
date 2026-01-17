@@ -28,7 +28,6 @@ Matcha is a finely ground powder made from specially grown and processed green t
   - [Bowls](#bowls)
   - [Whisks](#whisks)
 - [Learning](#learning)
-  - [Articles](#articles)
   - [Books](#books)
   - [Videos](#videos)
   - [Websites](#websites)
@@ -66,7 +65,6 @@ Matcha is a finely ground powder made from specially grown and processed green t
 | 📋 | Forums |
 | 🔴 | Reddit |
 | 📱 | Social Media |
-| 📰 | Articles |
 
 ---
 
@@ -333,10 +331,6 @@ Chasen - bamboo whisks
 
 Educational resources about matcha
 
-### Articles
-
-Educational articles and guides about matcha
-
 ### Books
 
 Books about matcha and tea
@@ -376,16 +370,23 @@ YouTube channels and tutorials
 
 Blogs and websites covering matcha
 
+- [Global Japanese Tea Association](https://gjtea.org/) 🌐 - Kyoto nonprofit offering tea courses and education
 - [History and Cultural Significance of Matcha](https://matchadirect.kyoto/blogs/matcha-101/japanese-matcha-tea-history) 🌐 - Tang Dynasty origins through Eisai and tea ceremony
+- [Japan Tea Door](https://www.nihon-cha.or.jp/door/index_en.html) 🌐 - Official portal to search tea shops across Japan
+- [Kyoto Tea Chamber](https://ujicha.or.jp/en/) 🌐 - Kyoto Prefecture official Uji tea certification body
 - [Matcha (Britannica)](https://www.britannica.com/topic/matcha) 🌐 - Encyclopedia entry on origins, production, and culture
 - [Matcha Grades and Characteristics](https://matchadirect.kyoto/blogs/matcha-101/matcha-grades-and-characteristics) 🌐 - Detailed explanation of ceremonial, daily, and culinary grades
 - [Matcha Health Benefits (Harvard)](https://www.health.harvard.edu/staying-healthy/matcha-a-look-at-possible-health-benefits) 🌐 - Harvard Medical School balanced overview with guidelines
 - [Matcha Source Blog](https://matchasource.com/blogs/matcha-life) 🌐 - Educational matcha articles
+- [Nihoncha Instructor Association](https://www.nihoncha-inst.com/english.html) 🌐 - NPO offering official Japanese tea instructor certs
+- [O-CHA NET](https://www.o-cha.net/english/) 🌐 - World Green Tea Association portal with tea encyclopedia
+- [OCHATIMES](https://ochatimes.com/en/) 🌐 - Japanese tea culture magazine featuring Shizuoka farms
 - [Perfect Daily Grind](https://perfectdailygrind.com/tag/matcha) 🌐 - Coffee/tea publication
 - [Serious Eats Matcha Guide](https://www.seriouseats.com/what-is-matcha-green-tea) 🌐 - Comprehensive matcha guide
 - [T Ching](https://www.tching.com/tag/matcha) 🌐 - Tea culture articles
 - [The Basics of Uji Tea: 800 Years of History](https://www.kyototourism.org/en/column/18050/) 🌐 - Official Kyoto tourism resource on Uji tradition
 - [Therapeutic Potential of Matcha Tea](https://pmc.ncbi.nlm.nih.gov/articles/PMC9792400/) 🌐 - Peer-reviewed critical review of human and animal studies
+- [Uji Tea World Heritage](https://ujicha.kyoto/en/) 🌐 - Official Uji tea UNESCO World Heritage initiative
 - [What is Uji Matcha?](https://matchadirect.kyoto/blogs/matcha-101/what-is-uji-matcha) 🌐 - Geographic designation and production areas
 
 ## Preparation
@@ -396,7 +397,12 @@ Guides and recipes for preparing matcha
 
 Lattes, smoothies, and contemporary recipes
 
+- [Breakfast Criminals](https://www.breakfastcriminals.com/matcha-101-healthy-recipes/) ✨ - Wellness-focused matcha recipes with health benefits
+- [Catherine Zhang Desserts](https://zhangcatherine.com/matcha-recipes/) ✨ - Matcha desserts from Netflix baking competition winner
+- [Cuzen Matcha Recipes](https://cuzenmatcha.com/blogs/matcha-recipes) ✨ - Modern recipes with Michelin chef collaborations
 - [How to Cold Brew Matcha](https://naokimatcha.com/blogs/recipes/how-to-make-cold-brew-matcha) ✨ - Cold brew methods and techniques
+- [Ippodo Tea Recipes](https://ippodotea.com/blogs/recipes-to-brew-japanese-tea) ✨ - Traditional Japanese tea brewing guides since 1717
+- [Jade Leaf Matcha Recipes](https://www.jadeleafmatcha.com/blogs/matcha-recipes) ✨ - 100+ matcha recipes from ceremonial to baking
 - [Just One Cookbook - Matcha](https://www.justonecookbook.com/tags/matcha) ✨ - Collection of matcha recipes
 - [Matcha Baking](https://www.kingarthurbaking.com/recipes/matcha) ✨ - Baking with matcha
 - [Matcha Cocktail Recipes](https://mizubatea.com/blogs/recipes/cocktail-recipe-roundup-7-matcha-cocktails-you-have-to-try) ✨ - Seven matcha cocktail recipes
@@ -405,19 +411,28 @@ Lattes, smoothies, and contemporary recipes
 - [Matcha Latte Recipe](https://minimalistbaker.com/how-to-make-a-matcha-latte) ✨ - Popular latte guide
 - [Matcha Latte Recipe](https://www.justonecookbook.com/green-tea-latte/) ✨ - Step-by-step guide by Just One Cookbook
 - [Matcha Smoothie Recipes](https://www.loveandlemons.com/matcha-smoothie) ✨ - Smoothie variations
+- [Senbird Tea Recipes](https://senbirdtea.com/blogs/recipes) ✨ - Creative matcha drinks and baking recipes
+- [Spatula Desserts](https://www.spatuladesserts.com/top-25-best-matcha-desserts/) ✨ - 31+ professional matcha dessert recipes
+- [Sudachi Recipes](https://sudachirecipes.com/matcha-dessert-recipes/) ✨ - Authentic Japanese matcha desserts by Yuto Omura
 
 ### Traditional
 
 Ceremonial preparation methods
 
+- [Asian Art Museum Chanoyu](https://education.asianart.org/resources/chanoyu-the-japanese-art-of-tea/) 🎋 - Educational resource on tea ceremony history and philosophy
 - [Basic Usucha (Ippodo)](https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha) 🎋 - Authoritative thin tea preparation from Ippodo (est. 1717)
 - [Chado Tea Ceremony](https://matcha.com/pages/chado-tea-ceremony) 🎋 - Comprehensive guide to the Way of Tea
+- [Enshu Sado School](https://www.enshuryu.com/en/enshu-sado-school/) 🎋 - Kobori Enshu samurai tea school, 400+ years of Kirei-sabi
 - [How to Make Matcha (Ippodo)](https://ippodo-tea.co.jp/en/tea/matcha/howto) 🎋 - Traditional preparation guide
 - [How to Prepare Usucha and Koicha](https://senbirdtea.com/blogs/green-tea/how-to-prepare-matcha-usucha-vs-koicha) 🎋 - Master matcha preparation guide
 - [Japanese Tea Ceremony Basics](https://www.japan-guide.com/e/e2096.html) 🎋 - Cultural overview
 - [Koicha vs Usucha](https://www.teavivre.com/info/koicha-vs-usucha.html) 🎋 - Thick vs thin matcha
+- [Mushanokoji Senke](https://www.mushakouji-senke.or.jp/english/) 🎋 - Third Sen family tea school, founded by Rikyu descendant
+- [Nezu Museum](https://www.nezu-muse.or.jp/en/) 🎋 - Tokyo museum with first-class tea ceremony utensils
 - [Omotesenke](https://www.omotesenke.jp) 🎋 - Major tea ceremony school
 - [Preparation of Matcha (Marukyu)](https://www.marukyu-koyamaen.co.jp/english/about-tea/enjoy-matcha.html) 🎋 - Usucha and koicha from Marukyu Koyamaen (est. 1704)
+- [Raku Museum](https://www.raku-yaki.or.jp/e/museum/) 🎋 - Kyoto museum of Raku tea bowls, 450 years heritage
+- [Urakuen Joan Teahouse](https://aichinow.pref.aichi.jp/en/spots/detail/179/) 🎋 - National Treasure teahouse built 1618, finest chashitsu
 - [Urasenke Way of Tea](https://www.urasenke.or.jp/texte/index.html) 🎋 - Official Urasenke school
 
 ## Shops
@@ -431,7 +446,10 @@ Multi-seller platforms
 - [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) 🛒 - Multi-seller matcha marketplace
 - [Best Matcha](https://best-matcha.com) 🛒 - Specialized matcha marketplace
 - [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) 🛒 - Auction and fixed-price matcha
+- [Global Tea Auction](https://www.globalteaauction.com) 🛒 - Worldwide tea auction platform connecting buyers and sellers
 - [Rakuten](https://www.rakuten.co.jp/) 🛒 - Japanese marketplace
+- [RateTea](https://ratetea.com) 🛒 - Tea database with 7500+ teas, user ratings, and brand comparisons
+- [Tea Review](https://teareview.com) 🛒 - Professional 100-point wine-style tea reviews and ratings
 
 ### Retailers
 
@@ -440,11 +458,17 @@ Curated multi-brand shops
 - [Den's Tea](https://denstea.com) 🏪 - Shizuoka tea importer since 1998
 - [Golde](https://golde.co) 🏪 - Wellness-focused matcha
 - [Hibiki-an](https://www.hibiki-an.com) 🏪 - Premium Japanese tea retailer
+- [Ikkyu Tea](https://ikkyu-tea.com) 🏪 - Fukuoka-based, freshly ground matcha, worldwide shipping
 - [Kettl](https://kettl.co) 🏪 - Brooklyn-based Japanese tea importer
 - [Matchaful](https://matchaful.com) 🏪 - NYC-based matcha company
+- [Nio Teas](https://nioteas.com) 🏪 - Japanese tea subscription with free kyusu teapot included
 - [O-Cha](https://www.o-cha.com) 🏪 - Uji tea specialist
 - [Sazen Tea](https://www.sazentea.com) 🏪 - Curated Uji matcha selection
+- [Tea Runners](https://tearunners.com) 🏪 - Award-winning curated subscription, 350+ teas worldwide
+- [Tencha](https://www.tencha.co.uk) 🏪 - London-based Japanese tea specialist with farm traceability
+- [The Tea Crane](https://www.the-tea-crane.com) 🏪 - Curated by certified tea master Tyas Sosen
 - [Yunomi](https://yunomi.life) 🏪 - Direct-trade Japanese tea platform
+- [Zen Wonders](https://zenwondersmatcha.com.au) 🏪 - Australian retailer of Uji matcha, monthly fresh airfreight
 
 ---
 
