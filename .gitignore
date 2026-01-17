@@ -1,7 +1,9 @@
 node_modules
-data.db
 dist
 .DS_Store
 query.ts
 plan.md
 tools.yaml
+.mcp.json
+
+# data.db is tracked - contains curated awesome list data
