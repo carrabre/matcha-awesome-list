@@ -25,7 +25,8 @@ interface TreeNode {
 
 function buildTree(parentId: string | null): TreeNode[] {
   const condition = parentId === null ? isNull(tags.parentId) : eq(tags.parentId, parentId);
-  const childTags = db.select().from(tags).where(condition).all();
+  const childTags = db.select().from(tags).where(condition).all()
+    .sort((a, b) => a.label.localeCompare(b.label));
 
   return childTags.map((tag) => {
     const tagResourceLinks = db
@@ -38,7 +39,8 @@ function buildTree(parentId: string | null): TreeNode[] {
     return {
       tag,
       children: buildTree(tag.id),
-      resources: tagResourceLinks.map((r) => r.resource),
+      resources: tagResourceLinks.map((r) => r.resource)
+        .sort((a, b) => a.label.localeCompare(b.label)),
     };
   });
 }

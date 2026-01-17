@@ -14,26 +14,26 @@ Matcha is a finely ground powder made from specially grown and processed green t
 
 ## Contents
 
-- [Shops](#shops)
-  - [Direct](#direct)
-  - [Retailers](#retailers)
-  - [Marketplaces](#marketplaces)
 - [Brands](#brands)
-  - [Japanese](#japanese)
   - [Chinese & Taiwanese](#chinese)
+  - [Japanese](#japanese)
   - [Western](#western)
+- [Community](#community)
+- [Equipment](#equipment)
+  - [Accessories](#accessories)
+  - [Bowls](#bowls)
+  - [Whisks](#whisks)
 - [Learning](#learning)
   - [Articles](#articles)
-  - [Videos](#videos)
   - [Books](#books)
-- [Equipment](#equipment)
-  - [Whisks](#whisks)
-  - [Bowls](#bowls)
-  - [Accessories](#accessories)
+  - [Videos](#videos)
 - [Preparation](#preparation)
-  - [Traditional](#traditional)
   - [Modern](#modern)
-- [Community](#community)
+  - [Traditional](#traditional)
+- [Shops](#shops)
+  - [Direct](#direct)
+  - [Marketplaces](#marketplaces)
+  - [Retailers](#retailers)
 
 ## Legend
 
@@ -41,74 +41,79 @@ Matcha is a finely ground powder made from specially grown and processed green t
 
 ---
 
-## Shops
-
-Online matcha shops organized by business model
-
-### Direct
-
-Buy directly from matcha producers
-
-- [Ippodo Tea](https://ippodotea.com) - Family-owned Kyoto tea house since 1717
-- [Marukyu Koyamaen](https://www.marukyu-koyamaen.co.jp/english/shop) - Historic Uji tea producer
-- [Aiya](https://aiya-america.com) - Japan's largest matcha producer, over 130 years
-- [Horii Shichimeien](https://horiishichimeien.com/en) - One of seven famous gardens of Uji
-- [Obubu Tea](https://obubutea.com) - Wazuka tea farm with tours
-- [Yamamotoyama](https://yamamotoyama.com) - Japan's oldest tea company since 1690
-- [d:matcha Kyoto](https://dmatcha.com) - Organic JAS certified Wazuka farm
-- [Matcha Direct](https://matchadirect.kyoto) - Ground-to-order from 160+ year producer
-
-### Retailers
-
-Curated multi-brand shops
-
-- [Sazen Tea](https://www.sazentea.com) - Curated Uji matcha selection
-- [Hibiki-an](https://www.hibiki-an.com) - Premium Japanese tea retailer
-- [Yunomi](https://yunomi.life) - Direct-trade Japanese tea platform
-- [Kettl](https://kettl.co) - Brooklyn-based Japanese tea importer
-- [Den's Tea](https://denstea.com) - Shizuoka tea importer since 1998
-- [O-Cha](https://www.o-cha.com) - Uji tea specialist
-- [Matchaful](https://matchaful.com) - NYC-based matcha company
-- [Golde](https://golde.co) - Wellness-focused matcha
-
-### Marketplaces
-
-Multi-seller platforms
-
-- [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) - Multi-seller matcha marketplace
-- [Rakuten](https://www.rakuten.co.jp/) - Japanese marketplace
-- [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) - Auction and fixed-price matcha
-
 ## Brands
 
 Matcha producers and brands by region
-
-### Japanese
-
-Traditional Japanese matcha producers
-
-- [Kyo Hayashiya](https://kyohayashiyamatcha.com/) - Premium Uji matcha since 1753
-- [Ujido](https://ujido.com/) - 185+ years Uji expertise
-- [Ocha & Co.](https://www.ochaandco.com/) - First flush Kyoto Uji matcha
-- [Tsuen Tea](https://www.tsuentea.com/) - World's oldest tea house (1160)
-- [Fukujuen](https://www.fukujuen-tea.com/) - Uji tea since 1790
 
 ### Chinese & Taiwanese
 
 Chinese and Taiwanese matcha brands
 
-- [Teavivre](https://www.teavivre.com/) - Chinese tea specialist
 - [Mei Leaf](https://meileaf.com/) - UK-based Chinese tea experts
 - [Path of Cha](https://pathofcha.com/) - Taiwanese and Chinese teas
+- [Teavivre](https://www.teavivre.com/) - Chinese tea specialist
+
+### Japanese
+
+Traditional Japanese matcha producers
+
+- [Fukujuen](https://www.fukujuen-tea.com/) - Uji tea since 1790
+- [Kyo Hayashiya](https://kyohayashiyamatcha.com/) - Premium Uji matcha since 1753
+- [Ocha & Co.](https://www.ochaandco.com/) - First flush Kyoto Uji matcha
+- [Tsuen Tea](https://www.tsuentea.com/) - World's oldest tea house (1160)
+- [Ujido](https://ujido.com/) - 185+ years Uji expertise
 
 ### Western
 
 Western matcha brands and importers
 
+- [Ceremonial Matcha](https://ceremonial-matcha.com/) - Premium ceremonial grade
 - [Encha](https://encha.com/) - Organic Uji matcha, US-based
 - [Jade Leaf](https://jadeleafmatcha.com/) - Popular US organic brand
-- [Ceremonial Matcha](https://ceremonial-matcha.com/) - Premium ceremonial grade
 - [Pique Tea](https://piquetea.com/) - Instant matcha crystals
+
+## Community
+
+Forums and social communities
+
+- [Instagram #matcha](https://www.instagram.com/explore/tags/matcha) - Matcha content on Instagram
+- [r/JapaneseFood](https://www.reddit.com/r/JapaneseFood) - Japanese food including matcha
+- [r/Matcha](https://www.reddit.com/r/Matcha) - Dedicated matcha subreddit
+- [r/tea](https://www.reddit.com/r/tea) - Reddit tea community
+- [Steepster](https://steepster.com) - Tea review platform
+- [Tea Discord](https://discord.gg/tea) - Active tea community Discord
+- [Tea Twitter/X Community](https://twitter.com/i/communities/1488942482486353923) - Tea community on X
+- [TeaChat](https://teachat.com) - Long-running tea forum
+- [Yunomi Discord](https://discord.gg/yunomi) - Japanese tea focused
+
+## Equipment
+
+Tools and accessories for matcha preparation
+
+### Accessories
+
+Sifters, scoops, and other tools
+
+- [Chakin (cloths)](https://yunomi.life/collections/chakin) - Tea ceremony cloths
+- [Chashaku (scoops)](https://www.hibiki-an.com/index.php/product/chashaku) - Bamboo scoops
+- [Matcha Accessories Guide](https://www.sazentea.com/en/blogs/matcha-accessories) - Guide to tools
+- [Natsume (tea caddies)](https://www.teavivre.com/natsume-matcha-tea-caddy.html) - Tea containers
+
+### Bowls
+
+Chawan - matcha bowls
+
+- [Artistic Nippon](https://artisticnippon.com/collections/chawan) - Curated chawan collection
+- [Shigaraki Ware](https://shigaraki.or.jp) - Shigaraki ceramic tradition
+- [Tokoname Pottery](https://tokoname.or.jp/en) - Traditional Japanese ceramics
+
+### Whisks
+
+Chasen - bamboo whisks
+
+- [Suikaen](https://suikaen.co.jp) - Takayama chasen makers
+- [Takayama Chasen](https://takayamachasen.com) - Traditional chasen from Takayama, Nara
+- [Tango Tanimura](https://tango-tanimura.com) - Artisan chasen craft
 
 ## Learning
 
@@ -119,91 +124,86 @@ Educational resources about matcha
 Written guides and blog posts
 
 - [Matcha Source Blog](https://matchasource.com/blogs/matcha-life) - Educational matcha articles
-- [Serious Eats Matcha Guide](https://www.seriouseats.com/what-is-matcha-green-tea) - Comprehensive matcha guide
 - [Perfect Daily Grind](https://perfectdailygrind.com/tag/matcha) - Coffee/tea publication
+- [Serious Eats Matcha Guide](https://www.seriouseats.com/what-is-matcha-green-tea) - Comprehensive matcha guide
 - [T Ching](https://www.tching.com/tag/matcha) - Tea culture articles
-
-### Videos
-
-YouTube channels and tutorials
-
-- [Mei Leaf](https://www.youtube.com/@MeiLeaf) - Tea education channel
-- [Japanese Green Tea In](https://www.youtube.com/@JapaneseGreenTeaIn) - Matcha preparation tutorials
-- [Matcha Maiden](https://www.youtube.com/@MatchaMaiden) - Matcha lifestyle content
 
 ### Books
 
 Books about matcha and tea
 
-- [The Tea in Japan](https://www.amazon.com/Tea-Japan-Essays-History-Practice/dp/0824833260) - Essays on Japanese tea history
 - [Japanese Tea Culture](https://www.amazon.com/Japanese-Tea-Culture-Four-Traditions/dp/0824831195) - Four traditions of tea ceremony
+- [The Tea in Japan](https://www.amazon.com/Tea-Japan-Essays-History-Practice/dp/0824833260) - Essays on Japanese tea history
 
-## Equipment
+### Videos
 
-Tools and accessories for matcha preparation
+YouTube channels and tutorials
 
-### Whisks
-
-Chasen - bamboo whisks
-
-- [Takayama Chasen](https://takayamachasen.com) - Traditional chasen from Takayama, Nara
-- [Suikaen](https://suikaen.co.jp) - Takayama chasen makers
-- [Tango Tanimura](https://tango-tanimura.com) - Artisan chasen craft
-
-### Bowls
-
-Chawan - matcha bowls
-
-- [Tokoname Pottery](https://tokoname.or.jp/en) - Traditional Japanese ceramics
-- [Shigaraki Ware](https://shigaraki.or.jp) - Shigaraki ceramic tradition
-- [Artistic Nippon](https://artisticnippon.com/collections/chawan) - Curated chawan collection
-
-### Accessories
-
-Sifters, scoops, and other tools
-
-- [Matcha Accessories Guide](https://www.sazentea.com/en/blogs/matcha-accessories) - Guide to tools
-- [Chashaku (scoops)](https://www.hibiki-an.com/index.php/product/chashaku) - Bamboo scoops
-- [Chakin (cloths)](https://yunomi.life/collections/chakin) - Tea ceremony cloths
-- [Natsume (tea caddies)](https://www.teavivre.com/natsume-matcha-tea-caddy.html) - Tea containers
+- [Japanese Green Tea In](https://www.youtube.com/@JapaneseGreenTeaIn) - Matcha preparation tutorials
+- [Matcha Maiden](https://www.youtube.com/@MatchaMaiden) - Matcha lifestyle content
+- [Mei Leaf](https://www.youtube.com/@MeiLeaf) - Tea education channel
 
 ## Preparation
 
 Guides and recipes for preparing matcha
-
-### Traditional
-
-Ceremonial preparation methods
-
-- [Urasenke Way of Tea](https://www.urasenke.or.jp/texte/index.html) - Official Urasenke school
-- [Omotesenke](https://www.omotesenke.jp) - Major tea ceremony school
-- [How to Make Matcha (Ippodo)](https://ippodo-tea.co.jp/en/tea/matcha/howto) - Traditional preparation guide
-- [Japanese Tea Ceremony Basics](https://www.japan-guide.com/e/e2096.html) - Cultural overview
-- [Koicha vs Usucha](https://www.teavivre.com/info/koicha-vs-usucha.html) - Thick vs thin matcha
 
 ### Modern
 
 Lattes, smoothies, and contemporary recipes
 
 - [Just One Cookbook - Matcha](https://www.justonecookbook.com/tags/matcha) - Collection of matcha recipes
+- [Matcha Baking](https://www.kingarthurbaking.com/recipes/matcha) - Baking with matcha
+- [Matcha Desserts](https://www.chopstickchronicles.com/category/matcha-recipes) - Japanese desserts
 - [Matcha Latte Recipe](https://minimalistbaker.com/how-to-make-a-matcha-latte) - Popular latte guide
 - [Matcha Smoothie Recipes](https://www.loveandlemons.com/matcha-smoothie) - Smoothie variations
-- [Matcha Desserts](https://www.chopstickchronicles.com/category/matcha-recipes) - Japanese desserts
-- [Matcha Baking](https://www.kingarthurbaking.com/recipes/matcha) - Baking with matcha
 
-## Community
+### Traditional
 
-Forums and social communities
+Ceremonial preparation methods
 
-- [r/tea](https://www.reddit.com/r/tea) - Reddit tea community
-- [r/Matcha](https://www.reddit.com/r/Matcha) - Dedicated matcha subreddit
-- [Tea Discord](https://discord.gg/tea) - Active tea community Discord
-- [r/JapaneseFood](https://www.reddit.com/r/JapaneseFood) - Japanese food including matcha
-- [Yunomi Discord](https://discord.gg/yunomi) - Japanese tea focused
-- [TeaChat](https://teachat.com) - Long-running tea forum
-- [Steepster](https://steepster.com) - Tea review platform
-- [Tea Twitter/X Community](https://twitter.com/i/communities/1488942482486353923) - Tea community on X
-- [Instagram #matcha](https://www.instagram.com/explore/tags/matcha) - Matcha content on Instagram
+- [How to Make Matcha (Ippodo)](https://ippodo-tea.co.jp/en/tea/matcha/howto) - Traditional preparation guide
+- [Japanese Tea Ceremony Basics](https://www.japan-guide.com/e/e2096.html) - Cultural overview
+- [Koicha vs Usucha](https://www.teavivre.com/info/koicha-vs-usucha.html) - Thick vs thin matcha
+- [Omotesenke](https://www.omotesenke.jp) - Major tea ceremony school
+- [Urasenke Way of Tea](https://www.urasenke.or.jp/texte/index.html) - Official Urasenke school
+
+## Shops
+
+Online matcha shops organized by business model
+
+### Direct
+
+Buy directly from matcha producers
+
+- [Aiya](https://aiya-america.com) - Japan's largest matcha producer, over 130 years
+- [d:matcha Kyoto](https://dmatcha.com) - Organic JAS certified Wazuka farm
+- [Horii Shichimeien](https://horiishichimeien.com/en) - One of seven famous gardens of Uji
+- [Ippodo Tea](https://ippodotea.com) - Family-owned Kyoto tea house since 1717
+- [Marukyu Koyamaen](https://www.marukyu-koyamaen.co.jp/english/shop) - Historic Uji tea producer
+- [Matcha Direct](https://matchadirect.kyoto) - Ground-to-order from 160+ year producer
+- [Obubu Tea](https://obubutea.com) - Wazuka tea farm with tours
+- [Yamamotoyama](https://yamamotoyama.com) - Japan's oldest tea company since 1690
+
+### Marketplaces
+
+Multi-seller platforms
+
+- [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) - Multi-seller matcha marketplace
+- [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) - Auction and fixed-price matcha
+- [Rakuten](https://www.rakuten.co.jp/) - Japanese marketplace
+
+### Retailers
+
+Curated multi-brand shops
+
+- [Den's Tea](https://denstea.com) - Shizuoka tea importer since 1998
+- [Golde](https://golde.co) - Wellness-focused matcha
+- [Hibiki-an](https://www.hibiki-an.com) - Premium Japanese tea retailer
+- [Kettl](https://kettl.co) - Brooklyn-based Japanese tea importer
+- [Matchaful](https://matchaful.com) - NYC-based matcha company
+- [O-Cha](https://www.o-cha.com) - Uji tea specialist
+- [Sazen Tea](https://www.sazentea.com) - Curated Uji matcha selection
+- [Yunomi](https://yunomi.life) - Direct-trade Japanese tea platform
 
 ---
 
