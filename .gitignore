@@ -1,3 +1,7 @@
 node_modules
 data.db
 dist
+.DS_Store
+query.ts
+plan.md
+tools.yaml
