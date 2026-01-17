@@ -1,42 +1,67 @@
-# Awesome Matcha [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Matcha 🍵 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> The ultimate curated list of matcha resources: **293+ links** to the best Japanese green tea brands, shops, equipment, recipes, and educational guides.
 
 [![GitHub stars](https://img.shields.io/github/stars/username/awesome-matcha?style=flat&logo=github&label=Stars)](https://github.com/username/awesome-matcha)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Last Commit](https://img.shields.io/github/last-commit/username/awesome-matcha)](https://github.com/username/awesome-matcha/commits)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-> A curated collection of the best matcha tea resources — shops, brands, educational guides, recipes, and tools for Japanese green tea enthusiasts worldwide.
+## What is Matcha?
 
-Matcha is a finely ground powder made from specially grown and processed green tea leaves, central to the Japanese tea ceremony and increasingly popular globally for its unique flavor and health benefits.
+**Matcha** (抹茶) is a finely ground powder made from specially grown and processed green tea leaves (*Camellia sinensis*). Unlike regular green tea where leaves are steeped and discarded, matcha involves consuming the entire leaf—providing more antioxidants, L-theanine, and a distinctive umami flavor.
+
+**Key characteristics:**
+- 🌱 **Origin**: Developed in China during the Tang Dynasty, perfected in Japan
+- 🏯 **Cultural significance**: Central to the Japanese tea ceremony (*chanoyu* or *sadō*)
+- ⚡ **Caffeine**: ~30-35mg per gram with L-theanine for calm, focused energy
+- 🎨 **Color**: Vibrant jade green indicates quality and proper shading (*tana* cultivation)
 
 > [!TIP]
-> Use the [Contents](#contents) below to navigate quickly. Entries marked with icons indicate special attributes — see [Legend](#legend).
+> Use the [Contents](#contents) below to navigate. Icons indicate categories — see [Legend](#legend).
+
+---
 
 ## Contents
 
-- [Brands](#brands)
-  - [Chinese & Taiwanese](#chinese)
-  - [Japanese](#japanese)
-  - [Western](#western)
-- [Community](#community)
-  - [Discord](#discord)
-  - [Forums](#forums)
-  - [Reddit](#reddit)
-  - [Social Media](#social)
-- [Equipment](#equipment)
-  - [Accessories](#accessories)
-  - [Bowls](#bowls)
-  - [Whisks](#whisks)
-- [Learning](#learning)
-  - [Books](#books)
-  - [Videos](#videos)
-  - [Websites](#websites)
-- [Preparation](#preparation)
-  - [Modern](#modern)
-  - [Traditional](#traditional)
-- [Shops](#shops)
-  - [Marketplaces](#marketplaces)
-  - [Retailers](#retailers)
+- [Awesome Matcha 🍵 ](#awesome-matcha--)
+  - [What is Matcha?](#what-is-matcha)
+  - [Contents](#contents)
+  - [Legend](#legend)
+  - [Brands](#brands)
+    - [Chinese \& Taiwanese](#chinese--taiwanese)
+    - [Japanese](#japanese)
+    - [Western](#western)
+  - [Community](#community)
+    - [Discord](#discord)
+    - [Forums](#forums)
+    - [Reddit](#reddit)
+    - [Social Media](#social-media)
+  - [Equipment](#equipment)
+    - [Accessories](#accessories)
+    - [Bowls](#bowls)
+    - [Whisks](#whisks)
+  - [Learning](#learning)
+    - [Books](#books)
+    - [Videos](#videos)
+    - [Websites](#websites)
+  - [Preparation](#preparation)
+    - [Modern](#modern)
+    - [Traditional](#traditional)
+  - [Shops](#shops)
+    - [Marketplaces](#marketplaces)
+    - [Retailers](#retailers)
+  - [Glossary](#glossary)
+    - [How is this list organized?](#how-is-this-list-organized)
+    - [What makes a resource "awesome"?](#what-makes-a-resource-awesome)
+    - [How do I suggest a new resource?](#how-do-i-suggest-a-new-resource)
+    - [Why isn't \[brand/shop\] on the list?](#why-isnt-brandshop-on-the-list)
+    - [How often is this list updated?](#how-often-is-this-list-updated)
+    - [What do the icons mean?](#what-do-the-icons-mean)
+    - [I found a broken link. What should I do?](#i-found-a-broken-link-what-should-i-do)
+  - [Related Lists](#related-lists)
+  - [Contributing](#contributing)
+  - [License](#license)
 
 ## Legend
 
@@ -444,7 +469,7 @@ Where to buy matcha (retailers and marketplaces)
 Multi-seller platforms
 
 - [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) 🛒 - Multi-seller matcha marketplace
-- [Best Matcha](https://best-matcha.com) 🛒 - Specialized matcha marketplace
+- [Best Matcha](https://best-matcha.com) 🛒 - The only specialized matcha marketplace
 - [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) 🛒 - Auction and fixed-price matcha
 - [Global Tea Auction](https://www.globalteaauction.com) 🛒 - Worldwide tea auction platform connecting buyers and sellers
 - [Rakuten](https://www.rakuten.co.jp/) 🛒 - Japanese marketplace
@@ -472,24 +497,65 @@ Curated multi-brand shops
 
 ---
 
+## Glossary
+
+Essential Japanese tea terminology for matcha enthusiasts.
+
+| Term | Romaji | Meaning |
+|------|--------|---------|
+| 抹茶 | matcha | Powdered green tea |
+| 茶道 | chadō/sadō | The Way of Tea (tea ceremony) |
+| 茶の湯 | chanoyu | Hot water for tea (tea ceremony) |
+| 茶碗 | chawan | Tea bowl |
+| 茶筅 | chasen | Bamboo whisk |
+| 茶杓 | chashaku | Bamboo scoop |
+| 茶巾 | chakin | Tea cloth |
+| 薄茶 | usucha | Thin tea (standard preparation) |
+| 濃茶 | koicha | Thick tea (ceremonial, uses more powder) |
+| 点前 | temae | Tea preparation procedure |
+| 棗 | natsume | Tea caddy for usucha |
+| 茶入 | chaire | Tea caddy for koicha |
+| 宇治 | Uji | Premier matcha region in Kyoto |
+| 西尾 | Nishio | Major matcha region in Aichi |
+| 八女 | Yame | Matcha region in Fukuoka |
+| 覆い | ōi | Shading process (20+ days before harvest) |
+| 碾茶 | tencha | Shade-grown leaves before grinding |
+| 石臼 | ishiusu | Stone mill for grinding matcha |
+| 一番茶 | ichibancha | First harvest (spring, highest quality) |
+| 旨味 | umami | Savory taste from amino acids |
+
+---
+
 <details>
 <summary><strong>Frequently Asked Questions</strong></summary>
 
-### What is ceremonial grade matcha?
+### How is this list organized?
 
-Ceremonial grade matcha is the highest quality matcha, made from the youngest tea leaves with stems and veins removed. It has a vibrant green color, smooth texture, and naturally sweet flavor without bitterness. Best enjoyed whisked with hot water.
+Resources are organized into six main categories: **Brands** (by region), **Community** (Discord, forums, Reddit, social), **Equipment** (whisks, bowls, accessories), **Learning** (books, videos, websites), **Preparation** (traditional and modern recipes), and **Shops** (retailers and marketplaces). Each category uses icons for quick identification.
 
-### What is culinary grade matcha?
+### What makes a resource "awesome"?
 
-Culinary grade matcha is designed for cooking and baking. It has a stronger, more robust flavor that holds up well when mixed with other ingredients. More affordable than ceremonial grade.
+To be included, a resource must be: actively maintained, focused on quality matcha content, provide genuine value to enthusiasts, and not be purely promotional spam. We prioritize authentic Japanese producers, established retailers, and educational content from credible sources.
 
-### How do I store matcha?
+### How do I suggest a new resource?
 
-Store matcha in an airtight container away from light, heat, and moisture. Refrigeration extends freshness. Once opened, consume within 1-2 months for best flavor.
+Open a pull request following our [contribution guidelines](CONTRIBUTING.md). Include the resource name, URL, category, and a brief description. Ensure it's not already listed and meets our quality standards.
 
-### How much caffeine is in matcha?
+### Why isn't [brand/shop] on the list?
 
-A typical serving (1g) contains approximately 30-35mg of caffeine. The L-theanine in matcha provides a calm, focused energy without the jitters associated with coffee.
+Either it hasn't been submitted yet, or it didn't meet our quality criteria. If you think a resource belongs here, please submit a PR! We welcome suggestions from the community.
+
+### How often is this list updated?
+
+The list is community-maintained and updated whenever PRs are merged. Check the [commit history](https://github.com/username/awesome-matcha/commits) for recent changes.
+
+### What do the icons mean?
+
+Icons indicate the resource's category at a glance. See the [Legend](#legend) section for the full icon reference. For example: 🇯🇵 = Japanese brand, 🏪 = Retailer, 🎥 = Video content.
+
+### I found a broken link. What should I do?
+
+Please [open an issue](https://github.com/username/awesome-matcha/issues) or submit a PR to remove/update the broken link. We appreciate help keeping the list current!
 
 </details>
 
@@ -499,9 +565,10 @@ A typical serving (1g) contains approximately 30-35mg of caffeine. The L-theanin
 
 Discover more awesome resources in related domains.
 
-- [Awesome Japan](https://github.com/jaywcjlove/awesome-japan) - Japanese culture, travel, and resources
-- [Awesome Food](https://github.com/jzarca01/awesome-food) - Food-related resources and APIs
-- [Awesome Nutrition](https://github.com/keshavgbpec/awesome-nutrition) - Health and nutrition resources
+- [Awesome Japan](https://github.com/jaywcjlove/awesome-japan) — Japanese culture, travel, and resources
+- [Awesome Food](https://github.com/jzarca01/awesome-food) — Food-related resources and APIs
+- [Awesome Nutrition](https://github.com/keshavgbpec/awesome-nutrition) — Health and nutrition resources
+- [Awesome Tea](https://github.com/sindresorhus/awesome/blob/main/readme.md) — General tea resources
 
 ---
 

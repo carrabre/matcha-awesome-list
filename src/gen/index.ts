@@ -108,16 +108,18 @@ function main() {
   const legend = generateLegend();
   const content = renderContent(tree);
   const repo = getRepoSlug();
+  const count = db.select().from(resources).all().length;
 
   const template = readFileSync(new URL("template.md", import.meta.url), "utf-8");
   const readme = template
     .replace(/\{\{REPO\}\}/g, repo)
+    .replace(/\{\{COUNT\}\}/g, String(count))
     .replace("{{TOC}}", toc)
     .replace("{{LEGEND}}", legend)
     .replace("{{RESOURCES}}", content);
 
   writeFileSync("README.md", readme);
-  console.log(`README.md generated (repo: ${repo})`);
+  console.log(`README.md generated (repo: ${repo}, ${count} resources)`);
 }
 
 main();
