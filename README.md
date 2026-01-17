@@ -84,12 +84,21 @@ Guides and recipes for preparing matcha
 Ceremonial preparation methods
 
 - [Urasenke Way of Tea](https://www.urasenke.or.jp/texte/index.html) - Official Urasenke school of Japanese tea ceremony
+- [Omotesenke](https://www.omotesenke.jp) - Another major tea ceremony school
+- [How to Make Matcha (Ippodo)](https://ippodo-tea.co.jp/en/tea/matcha/howto) - Traditional preparation guide
+- [Japanese Tea Ceremony Basics](https://www.japan-guide.com/e/e2096.html) - Cultural overview
+- [Koicha vs Usucha](https://www.teavivre.com/info/koicha-vs-usucha.html) - Thick vs thin matcha
 
 ### Modern
 
 Lattes, smoothies, and contemporary recipes
 
 - [Just One Cookbook - Matcha](https://www.justonecookbook.com/tags/matcha/) - Collection of matcha recipes from lattes to desserts
+- [Matcha Latte Recipe](https://minimalistbaker.com/how-to-make-a-matcha-latte/) - Popular latte guide
+- [Matcha Smoothie Recipes](https://www.loveandlemons.com/matcha-smoothie/) - Smoothie variations
+- [Matcha Desserts](https://www.chopstickchronicles.com/category/matcha-recipes/) - Japanese desserts
+- [Iced Matcha](https://pickuplines.com/iced-matcha-latte/) - Cold matcha drinks
+- [Matcha Baking](https://www.kingarthurbaking.com/recipes/matcha) - Baking with matcha
 
 ## Equipment
 
