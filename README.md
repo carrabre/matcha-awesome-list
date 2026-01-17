@@ -19,6 +19,10 @@ Matcha is a finely ground powder made from specially grown and processed green t
   - [Japanese](#japanese)
   - [Western](#western)
 - [Community](#community)
+  - [Discord](#discord)
+  - [Forums](#forums)
+  - [Reddit](#reddit)
+  - [Social Media](#social)
 - [Equipment](#equipment)
   - [Accessories](#accessories)
   - [Bowls](#bowls)
@@ -31,7 +35,6 @@ Matcha is a finely ground powder made from specially grown and processed green t
   - [Modern](#modern)
   - [Traditional](#traditional)
 - [Shops](#shops)
-  - [Direct](#direct)
   - [Marketplaces](#marketplaces)
   - [Retailers](#retailers)
 
@@ -51,6 +54,7 @@ Chinese and Taiwanese matcha brands
 
 - [Mei Leaf](https://meileaf.com/) - UK-based Chinese tea experts
 - [Path of Cha](https://pathofcha.com/) - Taiwanese and Chinese teas
+- [Riching Matcha](https://richingmatcha.com/) - China organic manufacturer
 - [Teavivre](https://www.teavivre.com/) - Chinese tea specialist
 
 ### Japanese
@@ -59,47 +63,101 @@ Traditional Japanese matcha producers
 
 - [Aiya](https://www.aiya-matcha.com/) - World's largest matcha producer
 - [Fukujuen](https://www.fukujuen-tea.com/) - Uji tea since 1790
+- [Horii Shichimeien](https://horiishichimeien.co.jp/) - One of seven famous Uji gardens
 - [Ippodo Tea](https://www.ippodo-tea.co.jp/en) - Kyoto tea house since 1717
 - [Ito En](https://www.itoen.com/) - Japan's largest tea company
 - [Kyo Hayashiya](https://kyohayashiyamatcha.com/) - Premium Uji matcha since 1753
+- [Maeda-en](https://www.maeda-en.com/) - Shizuoka matcha producer
 - [Maiko Tea](https://maikotea.jp/) - Premium ceremonial matcha
 - [Marukyu Koyamaen](https://www.marukyu-koyamaen.co.jp/english) - Premium Uji producer since 1688
+- [Matcha Konomi](https://matchakonomi.com/) - Single-origin Uji matcha
 - [Nakamura Tokichi](https://www.tokichi.jp/english) - Uji tea since 1854
 - [Nishio Matcha](https://nishiomatcha.com/) - Aichi prefecture matcha
+- [Obubu Tea Farms](https://obubutea.com/) - Wazuka farm with tours
 - [Ocha & Co.](https://www.ochaandco.com/) - First flush Kyoto Uji matcha
 - [Shogyokuen](https://shogyokuen.co.jp/en) - Award-winning Uji matcha
 - [Tsuen Tea](https://www.tsuentea.com/) - World's oldest tea house (1160)
+- [Tsujiri](https://www.tsujiri.co.jp/en) - Uji matcha since 1860
 - [Ujido](https://ujido.com/) - 185+ years Uji expertise
+- [Yamamasa Koyamaen](https://www.yamamasa-koyamaen.co.jp/en) - Historic Uji producer
 
 ### Western
 
 Western matcha brands and importers
 
 - [Breakaway Matcha](https://www.breakawaymatcha.com/) - Super-premium matcha
+- [Bree Matcha](https://essenzaa.com/bree-matcha) - Kagoshima premium
 - [Ceremonial Matcha](https://ceremonial-matcha.com/) - Premium ceremonial grade
+- [Chalait](https://chalait.com/) - NYC matcha café brand
 - [Chamberlain Coffee Matcha](https://chamberlaincoffee.com/collections/matcha) - Emma Chamberlain's matcha line
+- [Clever Matcha](https://clevermatcha.com/) - Functional matcha blends
 - [Cuzen Matcha](https://cuzenmatcha.com/) - Fresh-ground matcha machine
+- [David's Tea](https://www.davidstea.com/) - Canadian tea retailer
 - [DoMatcha](https://domatcha.com/) - Organic Japanese matcha
 - [Encha](https://encha.com/) - Organic Uji matcha, US-based
+- [Encha](https://www.encha.com/) - USDA organic from Uji
+- [Four Sigmatic](https://us.foursigmatic.com/collections/matcha) - Mushroom matcha blends
 - [Golde](https://golde.co/collections/matcha) - Wellness matcha blends
 - [Jade Leaf](https://jadeleafmatcha.com/) - Popular US organic brand
+- [Kenko Tea](https://kenkotea.com.au/) - Australian matcha retailer
+- [Kiss Me Organics](https://kissmeorganics.com/) - USDA organic matcha
+- [Matcha & Beyond](https://matchaandbeyond.com/) - Kyushu and Uji sourced
+- [Matcha Love](https://matchalove.com/) - ITO EN matcha line
+- [Matcha Maiden](https://matchamaiden.com/) - Melbourne-based organic
+- [Matcha Outlet](https://matchaoutlet.com/) - Bulk matcha supplier
 - [MatchaBar](https://matchabar.co/) - Brooklyn-based matcha brand
+- [Matchaeologist](https://matchaeologist.com/) - Uji matcha with Honzu shading
 - [Midori Spring](https://midorispring.com/) - Organic ceremonial grade
+- [Mikkusu Tea](https://mikkusutea.com/) - Pittsburgh artisan blends
+- [Mizuba Tea Co.](https://mizubatea.com/) - Single-estate Uji matcha
+- [Mountain Rose Herbs](https://mountainroseherbs.com/matcha) - Organic Kyoto matcha
+- [Navitas Organics](https://navitasorganics.com/collections/matcha) - Organic superfood brand
+- [OMGTea](https://omgteas.co.uk/) - UK organic matcha
+- [Pink Moon](https://drinkpinkmoon.com/) - Adaptogen matcha
 - [Pique Tea](https://piquetea.com/) - Instant matcha crystals
+- [PureChimp](https://purechimp.com/) - UK matcha with 1% Planet
+- [PureMatcha Australia](https://purematcha.com.au/) - Australian Uji importer
+- [Republic of Tea](https://www.republicoftea.com/matcha/c/matcha) - Premium tea brand
+- [Rishi Tea](https://www.rishi-tea.com/) - Direct trade Japanese tea
+- [Soar Organics](https://soarorganics.com/) - Kyoto organic matcha
+- [Sunfood Superfoods](https://www.sunfood.com/matcha) - Organic superfood matcha
+- [Tenzo Tea](https://tenzotea.com/) - Organic from Kagoshima
+- [The Steeping Room](https://thesteepingroom.com/) - Austin specialty tea
+- [Three Tree Tea](https://threetreetea.com/) - Kagoshima single-origin
+- [Vital Proteins Matcha](https://www.vitalproteins.com/collections/matcha) - Matcha with collagen
 
 ## Community
 
 Forums and social communities
 
-- [Instagram #matcha](https://www.instagram.com/explore/tags/matcha) - Matcha content on Instagram
+### Discord
+
+Discord servers for tea chat
+
+- [Tea Discord](https://discord.gg/tea) - Active tea community Discord
+- [Yunomi Discord](https://discord.gg/yunomi) - Japanese tea focused
+
+### Forums
+
+Discussion forums and review sites
+
+- [Steepster](https://steepster.com) - Tea review platform
+- [TeaChat](https://teachat.com) - Long-running tea forum
+
+### Reddit
+
+Subreddits for tea discussion
+
 - [r/JapaneseFood](https://www.reddit.com/r/JapaneseFood) - Japanese food including matcha
 - [r/Matcha](https://www.reddit.com/r/Matcha) - Dedicated matcha subreddit
 - [r/tea](https://www.reddit.com/r/tea) - Reddit tea community
-- [Steepster](https://steepster.com) - Tea review platform
-- [Tea Discord](https://discord.gg/tea) - Active tea community Discord
+
+### Social Media
+
+Social media communities
+
+- [Instagram #matcha](https://www.instagram.com/explore/tags/matcha) - Matcha content on Instagram
 - [Tea Twitter/X Community](https://twitter.com/i/communities/1488942482486353923) - Tea community on X
-- [TeaChat](https://teachat.com) - Long-running tea forum
-- [Yunomi Discord](https://discord.gg/yunomi) - Japanese tea focused
 
 ## Equipment
 
@@ -184,20 +242,7 @@ Ceremonial preparation methods
 
 ## Shops
 
-Online matcha shops organized by business model
-
-### Direct
-
-Buy directly from matcha producers
-
-- [Aiya](https://aiya-america.com) - Japan's largest matcha producer, over 130 years
-- [d:matcha Kyoto](https://dmatcha.com) - Organic JAS certified Wazuka farm
-- [Horii Shichimeien](https://horiishichimeien.com/en) - One of seven famous gardens of Uji
-- [Ippodo Tea](https://ippodotea.com) - Family-owned Kyoto tea house since 1717
-- [Marukyu Koyamaen](https://www.marukyu-koyamaen.co.jp/english/shop) - Historic Uji tea producer
-- [Matcha Direct](https://matchadirect.kyoto) - Ground-to-order from 160+ year producer
-- [Obubu Tea](https://obubutea.com) - Wazuka tea farm with tours
-- [Yamamotoyama](https://yamamotoyama.com) - Japan's oldest tea company since 1690
+Where to buy matcha (retailers and marketplaces)
 
 ### Marketplaces
 
