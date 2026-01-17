@@ -41,6 +41,7 @@
   - [Books](#books)
   - [Videos](#videos)
   - [Websites](#websites)
+- [Matcha Specialist](#matcha-specialist)
 - [Preparation](#preparation)
   - [Modern](#modern)
   - [Traditional](#traditional)
@@ -75,6 +76,7 @@
 | 📋 | Forums |
 | 🔴 | Reddit |
 | 📱 | Social Media |
+| 🍃 | Matcha Specialist |
 
 ---
 
@@ -90,7 +92,7 @@ Chinese and Taiwanese matcha brands
 - [Mei Leaf](https://meileaf.com/) 🇨🇳 - UK-based Chinese tea experts
 - [Path of Cha](https://pathofcha.com/) 🇨🇳 - Taiwanese and Chinese teas
 - [Red Blossom Tea](https://redblossomtea.com) 🇨🇳 - Taiwanese Lishan matcha, high-elevation sourcing
-- [Riching Matcha](https://richingmatcha.com/) 🇨🇳 - China organic manufacturer
+- [Riching Matcha](https://richingmatcha.com/) 🇨🇳 🍃 - China organic manufacturer
 - [Teavivre](https://www.teavivre.com/) 🇨🇳 - Chinese tea specialist
 - [Tradition Tea](https://tenrenfinetea.com) 🇨🇳 - Taiwan green tea powder, fifth generation
 
@@ -98,9 +100,9 @@ Chinese and Taiwanese matcha brands
 
 Traditional Japanese matcha producers
 
-- [Aiya](https://www.aiya-matcha.com/) 🇯🇵 - World's largest matcha producer
+- [Aiya](https://www.aiya-matcha.com/) 🇯🇵 🍃 - World's largest matcha producer
 - [Aiya Europe](https://www.aiya-europe.com/) 🇯🇵 - European arm of Aiya matcha
-- [d:matcha Kyoto](https://dmatcha.com/) 🇯🇵 - Wazuka farm direct-trade since 2014
+- [d:matcha Kyoto](https://dmatcha.com/) 🇯🇵 🍃 - Wazuka farm direct-trade since 2014
 - [Fukujuen](https://www.fukujuen-tea.com/) 🇯🇵 - Uji tea since 1790
 - [Hattori Tea Farm](https://hattoriteafarm.com/) 🇯🇵 - Shizuoka family tea farm
 - [Hekisuien](https://ujichamatcha.com/collections/hekisuien) 🇯🇵 - Founded 1867 in Uji, Kyoto Prefecture certified
@@ -112,24 +114,24 @@ Traditional Japanese matcha producers
 - [Kanbayashi Shunsho Honten](https://narateacompany.com/collections/kanbayashi-shunsho) 🇯🇵 - Uji tea house founded 1558, 15 generations of tea masters
 - [KIMIKURA](https://kimikuratea.com/) 🇯🇵 - Since 1933 in Shizuoka, competition-winning tea masters
 - [KIMIKURA Tea](https://kimikura.co.jp/) 🇯🇵 - Shizuoka matcha since 1883
-- [Kitao Matcha](https://kitaomatcha.com/) 🇯🇵 - Kyoto traditional matcha
+- [Kitao Matcha](https://kitaomatcha.com/) 🇯🇵 🍃 - Kyoto traditional matcha
 - [Kobayashi Tea Farm](https://kobayashiteafarm.com/) 🇯🇵 - Shizuoka organic tea farm
-- [Kyo Hayashiya](https://kyohayashiyamatcha.com/) 🇯🇵 - Premium Uji matcha since 1753
+- [Kyo Hayashiya](https://kyohayashiyamatcha.com/) 🇯🇵 🍃 - Premium Uji matcha since 1753
 - [Maeda-en](https://www.maeda-en.com/) 🇯🇵 - Shizuoka matcha producer
 - [Maiko Tea](https://maikotea.jp/) 🇯🇵 - Premium ceremonial matcha
 - [Marukyu Koyamaen](https://www.marukyu-koyamaen.co.jp/english) 🇯🇵 - Premium Uji producer since 1688
-- [Matcha Konomi](https://matchakonomi.com/) 🇯🇵 - Single-origin Uji matcha
-- [Matcha Moon](https://matchamoon.com/) 🇯🇵 - Organic Uji matcha
+- [Matcha Konomi](https://matchakonomi.com/) 🇯🇵 🍃 - Single-origin Uji matcha
+- [Matcha Moon](https://matchamoon.com/) 🇯🇵 🍃 - Organic Uji matcha
 - [Mitsuboshien Kanbayashi Sannyu](https://www.ujicha-kanbayashi.co.jp/english) 🇯🇵 - 500-year-old Uji tea house, 17 generations of Kanbayashi family
 - [Morihan](https://ujichamatcha.com/collections/morihan) 🇯🇵 - Established 1836 in Uji, 180+ years of craftsmanship
 - [Nakai Tea Farm](https://nakaiteafarm.com/) 🇯🇵 - Wazuka organic pioneer since 1680s
 - [Nakamura Tokichi](https://www.tokichi.jp/english) 🇯🇵 - Uji tea since 1854
 - [Nakamura Tokichi Honten](https://www.tokichi.jp/en) 🇯🇵 - Historic Uji tea house since 1854
-- [Naoki Matcha](https://naokimatcha.com/) 🇯🇵 - Premium Kagoshima matcha
-- [Nishio Matcha](https://nishiomatcha.com/) 🇯🇵 - Aichi prefecture matcha
+- [Naoki Matcha](https://naokimatcha.com/) 🇯🇵 🍃 - Premium Kagoshima matcha
+- [Nishio Matcha](https://nishiomatcha.com/) 🇯🇵 🍃 - Aichi prefecture matcha
 - [Obubu Tea Farms](https://obubutea.com/) 🇯🇵 - Wazuka farm with tours
 - [Ocha & Co.](https://www.ochaandco.com/) 🇯🇵 - First flush Kyoto Uji matcha
-- [OGJ Matcha](https://ogjmatcha.com/) 🇯🇵 - Direct-source Uji and Kagoshima matcha
+- [OGJ Matcha](https://ogjmatcha.com/) 🇯🇵 🍃 - Direct-source Uji and Kagoshima matcha
 - [Premium Health Japan](https://premiumhealthjapan.com/) 🇯🇵 - Japanese organic matcha
 - [Shogyokuen](https://shogyokuen.co.jp/en) 🇯🇵 - Award-winning Uji matcha
 - [Shohokuen](https://www.ujicha.com/english/about/) 🇯🇵 - Historic Uji tea house founded 1645, fourteen generations
@@ -140,72 +142,72 @@ Traditional Japanese matcha producers
 - [Ujido](https://ujido.com/) 🇯🇵 - 185+ years Uji expertise
 - [Yamamasa Koyamaen](https://www.yamamasa-koyamaen.co.jp/en) 🇯🇵 - Historic Uji producer
 - [Yamasan Kyoto Uji](https://www.kyotoyamasan.com/) 🇯🇵 - Three-generation Uji organic matcha pioneer, USDA certified
-- [Zen Wonders Matcha](https://zenwonders.com/) 🇯🇵 - Japanese tea and matcha
+- [Zen Wonders Matcha](https://zenwonders.com/) 🇯🇵 🍃 - Japanese tea and matcha
 
 ### Western
 
 Western matcha brands and importers
 
 - [Aiya America](https://www.aiya-america.com/) 🌍 - US arm of Aiya matcha
-- [AKI Matcha](https://akimatcha.com/) 🌍 - Direct-source Japanese matcha
+- [AKI Matcha](https://akimatcha.com/) 🌍 🍃 - Direct-source Japanese matcha
 - [Anatae](https://anatae.fr/) 🌍 - French organic matcha from Nishio, Kagoshima, Shizuoka
 - [Aprika Life](https://aprikalife.com/) 🌍 - Health-focused matcha
 - [Art of Tea](https://www.artoftea.com/) 🌍 - LA specialty tea with organic matcha
 - [AVANTCHA](https://www.avantcha.com/) 🌍 - Swiss luxury tea brand with Japanese matcha
 - [Bird & Blend Tea Co.](https://birdandblendtea.com/) 🌍 - UK creative tea blends
 - [Blue Bottle Coffee](https://bluebottlecoffee.com/) 🌍 - Oakland specialty coffee with Uji matcha
-- [Breakaway Matcha](https://www.breakawaymatcha.com/) 🌍 - Super-premium matcha
-- [Bree Matcha](https://essenzaa.com/bree-matcha) 🌍 - Kagoshima premium
-- [Ceremonial Matcha](https://ceremonial-matcha.com/) 🌍 - Premium ceremonial grade
-- [Cha Cha Matcha](https://chachamatcha.com/) 🌍 - NYC matcha café chain
+- [Breakaway Matcha](https://www.breakawaymatcha.com/) 🌍 🍃 - Super-premium matcha
+- [Bree Matcha](https://essenzaa.com/bree-matcha) 🌍 🍃 - Kagoshima premium
+- [Ceremonial Matcha](https://ceremonial-matcha.com/) 🌍 🍃 - Premium ceremonial grade
+- [Cha Cha Matcha](https://chachamatcha.com/) 🌍 🍃 - NYC matcha café chain
 - [Chalait](https://chalait.com/) 🌍 - NYC matcha café brand
 - [Chamberlain Coffee Matcha](https://chamberlaincoffee.com/collections/matcha) 🌍 - Emma Chamberlain's matcha line
 - [Clearspring](https://www.clearspring.co.uk/) 🌍 - UK organic Japanese foods
-- [Clever Matcha](https://clevermatcha.com/) 🌍 - Functional matcha blends
+- [Clever Matcha](https://clevermatcha.com/) 🌍 🍃 - Functional matcha blends
 - [Clevr Blends](https://clevrblends.com/) 🌍 - Oat milk matcha lattes
-- [Cuzen Matcha](https://cuzenmatcha.com/) 🌍 - Fresh-ground matcha machine
-- [Daily Matcha NZ](https://dailymatcha.co.nz/) 🌍 - New Zealand matcha specialist
+- [Cuzen Matcha](https://cuzenmatcha.com/) 🌍 🍃 - Fresh-ground matcha machine
+- [Daily Matcha NZ](https://dailymatcha.co.nz/) 🌍 🍃 - New Zealand matcha specialist
 - [David's Tea](https://www.davidstea.com/) 🌍 - Canadian tea retailer
-- [DoMatcha](https://domatcha.com/) 🌍 - Organic Japanese matcha
+- [DoMatcha](https://domatcha.com/) 🌍 🍃 - Organic Japanese matcha
 - [Encha](https://encha.com/) 🌍 - Organic Uji matcha, US-based
 - [Four Sigmatic](https://us.foursigmatic.com/collections/matcha) 🌍 - Mushroom matcha blends
-- [Gotcha Matcha](https://gotchamatcha.com/) 🌍 - US matcha brand
+- [Gotcha Matcha](https://gotchamatcha.com/) 🌍 🍃 - US matcha brand
 - [Green Caffeine](https://greencaffeine.com/) 🌍 - Matcha-based energy
 - [Gui Group](https://guigroup.com/) 🌍 - Premium tea importers
 - [Harney & Sons](https://www.harney.com/) 🌍 - NY fine tea company
-- [Hello Matcha](https://hellomatcha.com/) 🌍 - Premium matcha products
+- [Hello Matcha](https://hellomatcha.com/) 🌍 🍃 - Premium matcha products
 - [ICHA TEA](https://ichatea.com/) 🌍 - Premium matcha brand
-- [Iro Matcha](https://iromatcha.com/) 🌍 - Belgian brand with Kagoshima matcha
-- [Jade Leaf](https://jadeleafmatcha.com/) 🌍 - Popular US organic brand
+- [Iro Matcha](https://iromatcha.com/) 🌍 🍃 - Belgian brand with Kagoshima matcha
+- [Jade Leaf](https://jadeleafmatcha.com/) 🌍 🍃 - Popular US organic brand
 - [Kenko Tea](https://kenkotea.com.au/) 🌍 - Australian matcha retailer
 - [Kiss Me Organics](https://kissmeorganics.com/) 🌍 - USDA organic matcha
-- [Kumiko Matcha](https://kumikomatcha.com/) 🌍 - French organic matcha from Uji and Kyushu
-- [Littlefoot Matcha](https://littlefootmatcha.com/) 🌍 - Premium matcha brand
+- [Kumiko Matcha](https://kumikomatcha.com/) 🌍 🍃 - French organic matcha from Uji and Kyushu
+- [Littlefoot Matcha](https://littlefootmatcha.com/) 🌍 🍃 - Premium matcha brand
 - [Man Eating Tiger](https://maneatingtiger.com/) 🌍 - Brooklyn matcha café
-- [Matcha & Beyond](https://matchaandbeyond.com/) 🌍 - Kyushu and Uji sourced
-- [Matcha & CO](https://matchaandco.com/) 🌍 - Spanish brand with Uji ceremonial matcha
-- [Matcha DNA](https://matchadna.com/) 🌍 - Ceremonial matcha brand
-- [Matcha Factory](https://matchafactory.com/) 🌍 - Direct-import matcha
-- [Matcha Kari](https://matchakari.com/) 🌍 - Direct-trade organic Japanese matcha
-- [Matcha Lab](https://matchalab.com/) 🌍 - Premium matcha products
-- [Matcha Love](https://matchalove.com/) 🌍 - ITO EN matcha line
-- [Matcha Maiden](https://matchamaiden.com/) 🌍 - Melbourne-based organic
-- [Matcha Matcha UK](https://matchamatchauk.com/) 🌍 - UK matcha specialist
-- [Matcha Ninja](https://matchaninja.com/) 🌍 - Australian organic matcha
-- [Matcha Outlet](https://matchaoutlet.com/) 🌍 - Bulk matcha supplier
-- [Matcha Yu Tea](https://matchayutea.com.au/) 🌍 - Australian brand with Kyushu matcha
-- [Matcha Zen](https://matchazen.com/) 🌍 - Premium organic matcha
-- [Matcha.com](https://matcha.com/) 🌍 - Online matcha retailer
-- [MatchaBar](https://matchabar.co/) 🌍 - Brooklyn-based matcha brand
-- [Matchaeologist](https://matchaeologist.com/) 🌍 - Uji matcha with Honzu shading
+- [Matcha & Beyond](https://matchaandbeyond.com/) 🌍 🍃 - Kyushu and Uji sourced
+- [Matcha & CO](https://matchaandco.com/) 🌍 🍃 - Spanish brand with Uji ceremonial matcha
+- [Matcha DNA](https://matchadna.com/) 🌍 🍃 - Ceremonial matcha brand
+- [Matcha Factory](https://matchafactory.com/) 🌍 🍃 - Direct-import matcha
+- [Matcha Kari](https://matchakari.com/) 🌍 🍃 - Direct-trade organic Japanese matcha
+- [Matcha Lab](https://matchalab.com/) 🌍 🍃 - Premium matcha products
+- [Matcha Love](https://matchalove.com/) 🌍 🍃 - ITO EN matcha line
+- [Matcha Maiden](https://matchamaiden.com/) 🌍 🍃 - Melbourne-based organic
+- [Matcha Matcha UK](https://matchamatchauk.com/) 🌍 🍃 - UK matcha specialist
+- [Matcha Ninja](https://matchaninja.com/) 🌍 🍃 - Australian organic matcha
+- [Matcha Outlet](https://matchaoutlet.com/) 🌍 🍃 - Bulk matcha supplier
+- [Matcha Yu Tea](https://matchayutea.com.au/) 🌍 🍃 - Australian brand with Kyushu matcha
+- [Matcha Zen](https://matchazen.com/) 🌍 🍃 - Premium organic matcha
+- [Matcha.com](https://matcha.com/) 🌍 🍃 - Online matcha retailer
+- [MatchaBar](https://matchabar.co/) 🌍 🍃 - Brooklyn-based matcha brand
+- [Matchaeologist](https://matchaeologist.com/) 🌍 🍃 - Uji matcha with Honzu shading
 - [Midori Spring](https://midorispring.com/) 🌍 - Organic ceremonial grade
 - [Mighty Leaf](https://www.mightyleaf.com/) 🌍 - US tea company with matcha
 - [Mikkusu Tea](https://mikkusutea.com/) 🌍 - Pittsburgh artisan blends
-- [Milia Matcha](https://miliamatcha.com/) 🌍 - Boutique matcha brand
+- [Milia Matcha](https://miliamatcha.com/) 🌍 🍃 - Boutique matcha brand
 - [Mizuba Tea Co.](https://mizubatea.com/) 🌍 - Single-estate Uji matcha
 - [Moon Juice](https://moonjuice.com/) 🌍 - Venice wellness brand with adaptogen matcha
 - [Mountain Rose Herbs](https://mountainroseherbs.com/matcha) 🌍 - Organic Kyoto matcha
-- [Nami Matcha](https://namimatcha.com/) 🌍 - Direct-trade Uji matcha
+- [Nami Matcha](https://namimatcha.com/) 🌍 🍃 - Direct-trade Uji matcha
 - [Navitas Organics](https://navitasorganics.com/collections/matcha) 🌍 - Organic superfood brand
 - [Noritual Lab](https://norituallab.com/) 🌍 - Organic matcha and wellness products
 - [O'sulloc](https://www.osulloc.com/) 🌍 - Korean premium green tea
@@ -215,14 +217,14 @@ Western matcha brands and importers
 - [PerfectTed](https://perfectted.com/) 🌍 - UK matcha energy drinks
 - [Pink Moon](https://drinkpinkmoon.com/) 🌍 - Adaptogen matcha
 - [Pique Tea](https://piquetea.com/) 🌍 - Instant matcha crystals
-- [Preferred Matcha Tea](https://preferredmatchatea.com/) 🌍 - Premium matcha company
-- [Pure Matcha](https://purematcha.com/) 🌍 - Organic ceremonial matcha
+- [Preferred Matcha Tea](https://preferredmatchatea.com/) 🌍 🍃 - Premium matcha company
+- [Pure Matcha](https://purematcha.com/) 🌍 🍃 - Organic ceremonial matcha
 - [PureChimp](https://purechimp.com/) 🌍 - UK matcha with 1% Planet
-- [PureMatcha Australia](https://purematcha.com.au/) 🌍 - Australian Uji importer
+- [PureMatcha Australia](https://purematcha.com.au/) 🌍 🍃 - Australian Uji importer
 - [Republic of Tea](https://www.republicoftea.com/matcha/c/matcha) 🌍 - Premium tea brand
 - [Rishi Tea](https://www.rishi-tea.com/) 🌍 - Direct trade Japanese tea
 - [River Stone Tea](https://riverstonetea.com/) 🌍 - Premium tea with Japanese matcha
-- [Rocky's Matcha](https://rockysmatcha.com/) 🌍 - Organic ceremonial matcha
+- [Rocky's Matcha](https://rockysmatcha.com/) 🌍 🍃 - Organic ceremonial matcha
 - [Sencha Naturals](https://senchanaturals.com/) 🌍 - Matcha and green tea mints
 - [Soar Organics](https://soarorganics.com/) 🌍 - Kyoto organic matcha
 - [Ssanggye Tea](https://ssanggyetea.com/) 🌍 - Korean organic tea
@@ -235,13 +237,13 @@ Western matcha brands and importers
 - [Tenzo Tea](https://tenzotea.com/) 🌍 - Organic from Kagoshima
 - [The Steeping Room](https://thesteepingroom.com/) 🌍 - Austin specialty tea
 - [The Tea Makers](https://theteamakers.co.uk/) 🌍 - UK tea company
-- [Thea Matcha](https://theamatcha.com/) 🌍 - Premium organic ceremonial matcha
+- [Thea Matcha](https://theamatcha.com/) 🌍 🍃 - Premium organic ceremonial matcha
 - [Three Tree Tea](https://threetreetea.com/) 🌍 - Kagoshima single-origin
 - [TotaliTea](https://totalitea.co.uk/) 🌍 - UK specialty tea with Japanese matcha
 - [Twinings](https://www.twinings.co.uk/) 🌍 - Britain's oldest tea company since 1706
 - [Vital Proteins Matcha](https://www.vitalproteins.com/collections/matcha) 🌍 - Matcha with collagen
-- [Vivid Matcha](https://vividmatcha.com/) 🌍 - UK ready-to-drink organic matcha
-- [Wellness Matcha](https://wellnessmatcha.com/) 🌍 - Health-focused organic matcha
+- [Vivid Matcha](https://vividmatcha.com/) 🌍 🍃 - UK ready-to-drink organic matcha
+- [Wellness Matcha](https://wellnessmatcha.com/) 🌍 🍃 - Health-focused organic matcha
 - [Wild Foods](https://wildfoods.co/) 🌍 - Austin superfood brand with ceremonial matcha
 - [Zen Green Tea](https://zengreentea.com.au/) 🌍 - Australian matcha brand
 
@@ -255,7 +257,7 @@ Discord servers for tea chat
 
 - [CommuniTEA Discord](https://discord.com/invite/tea) 💬 - 5K+ members, general tea server
 - [Jesse's Teahouse Discord](https://discord.com/invite/jesse-s-teahouse-discord-849719518217633802) 💬 - Gongfu tea culture community with 7,700+ members
-- [Matcha Cafe Discord](https://discord.gg/matchacafe) 💬 - 20K+ members, active matcha community
+- [Matcha Cafe Discord](https://discord.gg/matchacafe) 💬 🍃 - 20K+ members, active matcha community
 - [Tea Discord](https://discord.gg/tea) 💬 - Active tea community Discord
 - [The Tea Table Discord](https://discord.com/invite/theteatable) 💬 - Community for tea education and learning together
 - [Yunomi Discord](https://discord.gg/yunomi) 💬 - Japanese tea focused
@@ -274,7 +276,7 @@ Subreddits for tea discussion
 
 - [r/GongFuCha](https://reddit.com/r/GongFuCha) 🔴 - Subreddit for gongfu brewing traditionalists
 - [r/JapaneseFood](https://www.reddit.com/r/JapaneseFood) 🔴 - Japanese food including matcha
-- [r/Matcha](https://www.reddit.com/r/Matcha) 🔴 - Dedicated matcha subreddit
+- [r/Matcha](https://www.reddit.com/r/Matcha) 🔴 🍃 - Dedicated matcha subreddit
 - [r/puer](https://reddit.com/r/puer) 🔴 - Subreddit for fans of puer and dark teas
 - [r/tea](https://www.reddit.com/r/tea) 🔴 - Reddit tea community
 - [r/teaexchange](https://reddit.com/r/teaexchange) 🔴 - Swap and trade tea with other redditors
@@ -369,10 +371,10 @@ YouTube channels and tutorials
 - [Global Tea Hut](https://www.youtube.com/@globalteahut) 🎥 - Nonprofit focused on contemplative tea practice
 - [Japanese Green Tea Co.](https://www.youtube.com/c/japanesegreenteaco) 🎥 - Recipes and educational content by Kei Nishida
 - [Japanese Green Tea In](https://www.youtube.com/@JapaneseGreenTeaIn) 🎥 - Matcha preparation tutorials
-- [Matcha Maiden](https://www.youtube.com/@MatchaMaiden) 🎥 - Matcha lifestyle content
+- [Matcha Maiden](https://www.youtube.com/@MatchaMaiden) 🎥 🍃 - Matcha lifestyle content
 - [Mei Leaf](https://www.youtube.com/@MeiLeaf) 🎥 - Tea education channel
 - [Nio Teas](https://www.youtube.com/@NioTeas) 🎥 - 54K subscribers, best free e-learning for Japanese green tea
-- [Samurai Matcha](https://youtube.com/@SamuraiMatcha) 🎥 - Japanese minimalist sharing tea ceremony culture
+- [Samurai Matcha](https://youtube.com/@SamuraiMatcha) 🎥 🍃 - Japanese minimalist sharing tea ceremony culture
 - [Tea with Jann](https://youtube.com/@teawithjann) 🎥 - Weekly tea content including Japanese tea features
 - [The Tea Crane](https://www.youtube.com/c/theteacrane) 🎥 - Tyas Sosen, certified Japanese tea instructor
 
@@ -381,13 +383,13 @@ YouTube channels and tutorials
 Blogs and websites covering matcha
 
 - [Global Japanese Tea Association](https://gjtea.org/) 🌐 - Kyoto nonprofit offering tea courses and education
-- [History and Cultural Significance of Matcha](https://matchadirect.kyoto/blogs/matcha-101/japanese-matcha-tea-history) 🌐 - Tang Dynasty origins through Eisai and tea ceremony
+- [History and Cultural Significance of Matcha](https://matchadirect.kyoto/blogs/matcha-101/japanese-matcha-tea-history) 🌐 🍃 - Tang Dynasty origins through Eisai and tea ceremony
 - [Japan Tea Door](https://www.nihon-cha.or.jp/door/index_en.html) 🌐 - Official portal to search tea shops across Japan
 - [Kyoto Tea Chamber](https://ujicha.or.jp/en/) 🌐 - Kyoto Prefecture official Uji tea certification body
-- [Matcha (Britannica)](https://www.britannica.com/topic/matcha) 🌐 - Encyclopedia entry on origins, production, and culture
-- [Matcha Grades and Characteristics](https://matchadirect.kyoto/blogs/matcha-101/matcha-grades-and-characteristics) 🌐 - Detailed explanation of ceremonial, daily, and culinary grades
-- [Matcha Health Benefits (Harvard)](https://www.health.harvard.edu/staying-healthy/matcha-a-look-at-possible-health-benefits) 🌐 - Harvard Medical School balanced overview with guidelines
-- [Matcha Source Blog](https://matchasource.com/blogs/matcha-life) 🌐 - Educational matcha articles
+- [Matcha (Britannica)](https://www.britannica.com/topic/matcha) 🌐 🍃 - Encyclopedia entry on origins, production, and culture
+- [Matcha Grades and Characteristics](https://matchadirect.kyoto/blogs/matcha-101/matcha-grades-and-characteristics) 🌐 🍃 - Detailed explanation of ceremonial, daily, and culinary grades
+- [Matcha Health Benefits (Harvard)](https://www.health.harvard.edu/staying-healthy/matcha-a-look-at-possible-health-benefits) 🌐 🍃 - Harvard Medical School balanced overview with guidelines
+- [Matcha Source Blog](https://matchasource.com/blogs/matcha-life) 🌐 🍃 - Educational matcha articles
 - [Nihoncha Instructor Association](https://www.nihoncha-inst.com/english.html) 🌐 - NPO offering official Japanese tea instructor certs
 - [O-CHA NET](https://www.o-cha.net/english/) 🌐 - World Green Tea Association portal with tea encyclopedia
 - [OCHATIMES](https://ochatimes.com/en/) 🌐 - Japanese tea culture magazine featuring Shizuoka farms
@@ -395,9 +397,81 @@ Blogs and websites covering matcha
 - [Serious Eats Matcha Guide](https://www.seriouseats.com/what-is-matcha-green-tea) 🌐 - Comprehensive matcha guide
 - [T Ching](https://www.tching.com/tag/matcha) 🌐 - Tea culture articles
 - [The Basics of Uji Tea: 800 Years of History](https://www.kyototourism.org/en/column/18050/) 🌐 - Official Kyoto tourism resource on Uji tradition
-- [Therapeutic Potential of Matcha Tea](https://pmc.ncbi.nlm.nih.gov/articles/PMC9792400/) 🌐 - Peer-reviewed critical review of human and animal studies
+- [Therapeutic Potential of Matcha Tea](https://pmc.ncbi.nlm.nih.gov/articles/PMC9792400/) 🌐 🍃 - Peer-reviewed critical review of human and animal studies
 - [Uji Tea World Heritage](https://ujicha.kyoto/en/) 🌐 - Official Uji tea UNESCO World Heritage initiative
-- [What is Uji Matcha?](https://matchadirect.kyoto/blogs/matcha-101/what-is-uji-matcha) 🌐 - Geographic designation and production areas
+- [What is Uji Matcha?](https://matchadirect.kyoto/blogs/matcha-101/what-is-uji-matcha) 🌐 🍃 - Geographic designation and production areas
+
+## Matcha Specialist
+
+Exclusively focused on matcha
+
+- [Aiya](https://www.aiya-matcha.com/) 🇯🇵 🍃 - World's largest matcha producer
+- [AKI Matcha](https://akimatcha.com/) 🌍 🍃 - Direct-source Japanese matcha
+- [Best Matcha](https://best-matcha.com) 🛒 🍃 - Specialized matcha marketplace
+- [Breakaway Matcha](https://www.breakawaymatcha.com/) 🌍 🍃 - Super-premium matcha
+- [Bree Matcha](https://essenzaa.com/bree-matcha) 🌍 🍃 - Kagoshima premium
+- [Ceremonial Matcha](https://ceremonial-matcha.com/) 🌍 🍃 - Premium ceremonial grade
+- [Cha Cha Matcha](https://chachamatcha.com/) 🌍 🍃 - NYC matcha café chain
+- [Clever Matcha](https://clevermatcha.com/) 🌍 🍃 - Functional matcha blends
+- [Cuzen Matcha](https://cuzenmatcha.com/) 🌍 🍃 - Fresh-ground matcha machine
+- [Cuzen Matcha Recipes](https://cuzenmatcha.com/blogs/matcha-recipes) ✨ 🍃 - Modern recipes with Michelin chef collaborations
+- [d:matcha Kyoto](https://dmatcha.com/) 🇯🇵 🍃 - Wazuka farm direct-trade since 2014
+- [Daily Matcha NZ](https://dailymatcha.co.nz/) 🌍 🍃 - New Zealand matcha specialist
+- [DoMatcha](https://domatcha.com/) 🌍 🍃 - Organic Japanese matcha
+- [Gotcha Matcha](https://gotchamatcha.com/) 🌍 🍃 - US matcha brand
+- [Hello Matcha](https://hellomatcha.com/) 🌍 🍃 - Premium matcha products
+- [History and Cultural Significance of Matcha](https://matchadirect.kyoto/blogs/matcha-101/japanese-matcha-tea-history) 🌐 🍃 - Tang Dynasty origins through Eisai and tea ceremony
+- [Iro Matcha](https://iromatcha.com/) 🌍 🍃 - Belgian brand with Kagoshima matcha
+- [Jade Leaf](https://jadeleafmatcha.com/) 🌍 🍃 - Popular US organic brand
+- [Jade Leaf Matcha Recipes](https://www.jadeleafmatcha.com/blogs/matcha-recipes) ✨ 🍃 - 100+ matcha recipes from ceremonial to baking
+- [Kitao Matcha](https://kitaomatcha.com/) 🇯🇵 🍃 - Kyoto traditional matcha
+- [Kumiko Matcha](https://kumikomatcha.com/) 🌍 🍃 - French organic matcha from Uji and Kyushu
+- [Kyo Hayashiya](https://kyohayashiyamatcha.com/) 🇯🇵 🍃 - Premium Uji matcha since 1753
+- [Littlefoot Matcha](https://littlefootmatcha.com/) 🌍 🍃 - Premium matcha brand
+- [Matcha (Britannica)](https://www.britannica.com/topic/matcha) 🌐 🍃 - Encyclopedia entry on origins, production, and culture
+- [Matcha & Beyond](https://matchaandbeyond.com/) 🌍 🍃 - Kyushu and Uji sourced
+- [Matcha & CO](https://matchaandco.com/) 🌍 🍃 - Spanish brand with Uji ceremonial matcha
+- [Matcha Cafe Discord](https://discord.gg/matchacafe) 💬 🍃 - 20K+ members, active matcha community
+- [Matcha DNA](https://matchadna.com/) 🌍 🍃 - Ceremonial matcha brand
+- [Matcha Factory](https://matchafactory.com/) 🌍 🍃 - Direct-import matcha
+- [Matcha Grades and Characteristics](https://matchadirect.kyoto/blogs/matcha-101/matcha-grades-and-characteristics) 🌐 🍃 - Detailed explanation of ceremonial, daily, and culinary grades
+- [Matcha Health Benefits (Harvard)](https://www.health.harvard.edu/staying-healthy/matcha-a-look-at-possible-health-benefits) 🌐 🍃 - Harvard Medical School balanced overview with guidelines
+- [Matcha Kari](https://matchakari.com/) 🌍 🍃 - Direct-trade organic Japanese matcha
+- [Matcha Konomi](https://matchakonomi.com/) 🇯🇵 🍃 - Single-origin Uji matcha
+- [Matcha Lab](https://matchalab.com/) 🌍 🍃 - Premium matcha products
+- [Matcha Love](https://matchalove.com/) 🌍 🍃 - ITO EN matcha line
+- [Matcha Maiden](https://www.youtube.com/@MatchaMaiden) 🎥 🍃 - Matcha lifestyle content
+- [Matcha Maiden](https://matchamaiden.com/) 🌍 🍃 - Melbourne-based organic
+- [Matcha Matcha UK](https://matchamatchauk.com/) 🌍 🍃 - UK matcha specialist
+- [Matcha Moon](https://matchamoon.com/) 🇯🇵 🍃 - Organic Uji matcha
+- [Matcha Ninja](https://matchaninja.com/) 🌍 🍃 - Australian organic matcha
+- [Matcha Outlet](https://matchaoutlet.com/) 🌍 🍃 - Bulk matcha supplier
+- [Matcha Source Blog](https://matchasource.com/blogs/matcha-life) 🌐 🍃 - Educational matcha articles
+- [Matcha Yu Tea](https://matchayutea.com.au/) 🌍 🍃 - Australian brand with Kyushu matcha
+- [Matcha Zen](https://matchazen.com/) 🌍 🍃 - Premium organic matcha
+- [Matcha.com](https://matcha.com/) 🌍 🍃 - Online matcha retailer
+- [MatchaBar](https://matchabar.co/) 🌍 🍃 - Brooklyn-based matcha brand
+- [Matchaeologist](https://matchaeologist.com/) 🌍 🍃 - Uji matcha with Honzu shading
+- [Matchaful](https://matchaful.com) 🏪 🍃 - NYC-based matcha company
+- [Milia Matcha](https://miliamatcha.com/) 🌍 🍃 - Boutique matcha brand
+- [Nami Matcha](https://namimatcha.com/) 🌍 🍃 - Direct-trade Uji matcha
+- [Naoki Matcha](https://naokimatcha.com/) 🇯🇵 🍃 - Premium Kagoshima matcha
+- [Nishio Matcha](https://nishiomatcha.com/) 🇯🇵 🍃 - Aichi prefecture matcha
+- [OGJ Matcha](https://ogjmatcha.com/) 🇯🇵 🍃 - Direct-source Uji and Kagoshima matcha
+- [Preferred Matcha Tea](https://preferredmatchatea.com/) 🌍 🍃 - Premium matcha company
+- [Pure Matcha](https://purematcha.com/) 🌍 🍃 - Organic ceremonial matcha
+- [PureMatcha Australia](https://purematcha.com.au/) 🌍 🍃 - Australian Uji importer
+- [r/Matcha](https://www.reddit.com/r/Matcha) 🔴 🍃 - Dedicated matcha subreddit
+- [Riching Matcha](https://richingmatcha.com/) 🇨🇳 🍃 - China organic manufacturer
+- [Rocky's Matcha](https://rockysmatcha.com/) 🌍 🍃 - Organic ceremonial matcha
+- [Samurai Matcha](https://youtube.com/@SamuraiMatcha) 🎥 🍃 - Japanese minimalist sharing tea ceremony culture
+- [Thea Matcha](https://theamatcha.com/) 🌍 🍃 - Premium organic ceremonial matcha
+- [Therapeutic Potential of Matcha Tea](https://pmc.ncbi.nlm.nih.gov/articles/PMC9792400/) 🌐 🍃 - Peer-reviewed critical review of human and animal studies
+- [Vivid Matcha](https://vividmatcha.com/) 🌍 🍃 - UK ready-to-drink organic matcha
+- [Wellness Matcha](https://wellnessmatcha.com/) 🌍 🍃 - Health-focused organic matcha
+- [What is Uji Matcha?](https://matchadirect.kyoto/blogs/matcha-101/what-is-uji-matcha) 🌐 🍃 - Geographic designation and production areas
+- [Zen Wonders](https://zenwondersmatcha.com.au) 🏪 🍃 - Australian retailer of Uji matcha, monthly fresh airfreight
+- [Zen Wonders Matcha](https://zenwonders.com/) 🇯🇵 🍃 - Japanese tea and matcha
 
 ## Preparation
 
@@ -409,10 +483,10 @@ Lattes, smoothies, and contemporary recipes
 
 - [Breakfast Criminals](https://www.breakfastcriminals.com/matcha-101-healthy-recipes/) ✨ - Wellness-focused matcha recipes with health benefits
 - [Catherine Zhang Desserts](https://zhangcatherine.com/matcha-recipes/) ✨ - Matcha desserts from Netflix baking competition winner
-- [Cuzen Matcha Recipes](https://cuzenmatcha.com/blogs/matcha-recipes) ✨ - Modern recipes with Michelin chef collaborations
+- [Cuzen Matcha Recipes](https://cuzenmatcha.com/blogs/matcha-recipes) ✨ 🍃 - Modern recipes with Michelin chef collaborations
 - [How to Cold Brew Matcha](https://naokimatcha.com/blogs/recipes/how-to-make-cold-brew-matcha) ✨ - Cold brew methods and techniques
 - [Ippodo Tea Recipes](https://ippodotea.com/blogs/recipes-to-brew-japanese-tea) ✨ - Traditional Japanese tea brewing guides since 1717
-- [Jade Leaf Matcha Recipes](https://www.jadeleafmatcha.com/blogs/matcha-recipes) ✨ - 100+ matcha recipes from ceremonial to baking
+- [Jade Leaf Matcha Recipes](https://www.jadeleafmatcha.com/blogs/matcha-recipes) ✨ 🍃 - 100+ matcha recipes from ceremonial to baking
 - [Just One Cookbook - Matcha](https://www.justonecookbook.com/tags/matcha) ✨ - Collection of matcha recipes
 - [Matcha Baking](https://www.kingarthurbaking.com/recipes/matcha) ✨ - Baking with matcha
 - [Matcha Cocktail Recipes](https://mizubatea.com/blogs/recipes/cocktail-recipe-roundup-7-matcha-cocktails-you-have-to-try) ✨ - Seven matcha cocktail recipes
@@ -454,7 +528,7 @@ Where to buy matcha (retailers and marketplaces)
 Multi-seller platforms
 
 - [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) 🛒 - Multi-seller matcha marketplace
-- [Best Matcha](https://best-matcha.com) 🛒 - Specialized matcha marketplace
+- [Best Matcha](https://best-matcha.com) 🛒 🍃 - Specialized matcha marketplace
 - [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) 🛒 - Auction and fixed-price matcha
 - [Global Tea Auction](https://www.globalteaauction.com) 🛒 - Worldwide tea auction platform connecting buyers and sellers
 - [Rakuten](https://www.rakuten.co.jp/) 🛒 - Japanese marketplace
@@ -470,7 +544,7 @@ Curated multi-brand shops
 - [Hibiki-an](https://www.hibiki-an.com) 🏪 - Premium Japanese tea retailer
 - [Ikkyu Tea](https://ikkyu-tea.com) 🏪 - Fukuoka-based, freshly ground matcha, worldwide shipping
 - [Kettl](https://kettl.co) 🏪 - Brooklyn-based Japanese tea importer
-- [Matchaful](https://matchaful.com) 🏪 - NYC-based matcha company
+- [Matchaful](https://matchaful.com) 🏪 🍃 - NYC-based matcha company
 - [Nio Teas](https://nioteas.com) 🏪 - Japanese tea subscription with free kyusu teapot included
 - [O-Cha](https://www.o-cha.com) 🏪 - Uji tea specialist
 - [Sazen Tea](https://www.sazentea.com) 🏪 - Curated Uji matcha selection
@@ -478,7 +552,7 @@ Curated multi-brand shops
 - [Tencha](https://www.tencha.co.uk) 🏪 - London-based Japanese tea specialist with farm traceability
 - [The Tea Crane](https://www.the-tea-crane.com) 🏪 - Curated by certified tea master Tyas Sosen
 - [Yunomi](https://yunomi.life) 🏪 - Direct-trade Japanese tea platform
-- [Zen Wonders](https://zenwondersmatcha.com.au) 🏪 - Australian retailer of Uji matcha, monthly fresh airfreight
+- [Zen Wonders](https://zenwondersmatcha.com.au) 🏪 🍃 - Australian retailer of Uji matcha, monthly fresh airfreight
 
 ---
 
