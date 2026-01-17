@@ -70,3 +70,19 @@ function renderContent(nodes: TreeNode[], depth = 2): string {
     })
     .join("\n\n");
 }
+
+function main() {
+  const tree = buildTree(null);
+  const toc = generateToc(tree);
+  const content = renderContent(tree);
+
+  const template = readFileSync("template.md", "utf-8");
+  const readme = template
+    .replace("{{TOC}}", toc)
+    .replace("{{RESOURCES}}", content);
+
+  writeFileSync("README.md", readme);
+  console.log("README.md generated");
+}
+
+main();
