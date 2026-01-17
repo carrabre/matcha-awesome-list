@@ -31,3 +31,42 @@ function buildTree(parentId: string | null): TreeNode[] {
     };
   });
 }
+
+function generateToc(nodes: TreeNode[], depth = 0): string {
+  return nodes
+    .map((node) => {
+      const indent = "  ".repeat(depth);
+      const line = `${indent}- [${node.tag.label}](#${node.tag.slug})`;
+      const childToc = generateToc(node.children, depth + 1);
+      return childToc ? `${line}\n${childToc}` : line;
+    })
+    .join("\n");
+}
+
+function renderContent(nodes: TreeNode[], depth = 2): string {
+  return nodes
+    .map((node) => {
+      const heading = "#".repeat(depth);
+      const lines = [`${heading} ${node.tag.label}`];
+
+      if (node.tag.description) {
+        lines.push("", node.tag.description);
+      }
+
+      if (node.resources.length > 0) {
+        lines.push("");
+        node.resources.forEach((r) => {
+          const desc = r.description ? ` - ${r.description}` : "";
+          lines.push(`- [${r.label}](${r.url})${desc}`);
+        });
+      }
+
+      const childContent = renderContent(node.children, depth + 1);
+      if (childContent) {
+        lines.push("", childContent);
+      }
+
+      return lines.join("\n");
+    })
+    .join("\n\n");
+}
