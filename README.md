@@ -2,9 +2,9 @@
 
 > The ultimate curated list of matcha resources: **293+ links** to the best Japanese green tea brands, shops, equipment, recipes, and educational guides.
 
-[![GitHub stars](https://img.shields.io/github/stars/username/awesome-matcha?style=flat&logo=github&label=Stars)](https://github.com/username/awesome-matcha)
+[![GitHub stars](https://img.shields.io/github/stars/joachimBrindeau/matcha-awesome-list?style=flat&logo=github&label=Stars)](https://github.com/joachimBrindeau/matcha-awesome-list)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Last Commit](https://img.shields.io/github/last-commit/username/awesome-matcha)](https://github.com/username/awesome-matcha/commits)
+[![Last Commit](https://img.shields.io/github/last-commit/joachimBrindeau/matcha-awesome-list)](https://github.com/joachimBrindeau/matcha-awesome-list/commits)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ## What is Matcha?
@@ -24,44 +24,29 @@
 
 ## Contents
 
-- [Awesome Matcha 🍵 ](#awesome-matcha--)
-  - [What is Matcha?](#what-is-matcha)
-  - [Contents](#contents)
-  - [Legend](#legend)
-  - [Brands](#brands)
-    - [Chinese \& Taiwanese](#chinese--taiwanese)
-    - [Japanese](#japanese)
-    - [Western](#western)
-  - [Community](#community)
-    - [Discord](#discord)
-    - [Forums](#forums)
-    - [Reddit](#reddit)
-    - [Social Media](#social-media)
-  - [Equipment](#equipment)
-    - [Accessories](#accessories)
-    - [Bowls](#bowls)
-    - [Whisks](#whisks)
-  - [Learning](#learning)
-    - [Books](#books)
-    - [Videos](#videos)
-    - [Websites](#websites)
-  - [Preparation](#preparation)
-    - [Modern](#modern)
-    - [Traditional](#traditional)
-  - [Shops](#shops)
-    - [Marketplaces](#marketplaces)
-    - [Retailers](#retailers)
-  - [Glossary](#glossary)
-    - [How is this list organized?](#how-is-this-list-organized)
-    - [What makes a resource "awesome"?](#what-makes-a-resource-awesome)
-    - [How do I suggest a new resource?](#how-do-i-suggest-a-new-resource)
-    - [Why isn't \[brand/shop\] on the list?](#why-isnt-brandshop-on-the-list)
-    - [How often is this list updated?](#how-often-is-this-list-updated)
-    - [What do the icons mean?](#what-do-the-icons-mean)
-    - [I found a broken link. What should I do?](#i-found-a-broken-link-what-should-i-do)
-  - [Related Lists](#related-lists)
-  - [Contributing](#contributing)
-  - [License](#license)
+- [Brands](#brands)
+  - [Chinese & Taiwanese](#chinese)
+  - [Japanese](#japanese)
+  - [Western](#western)
+- [Community](#community)
+  - [Discord](#discord)
+  - [Forums](#forums)
+  - [Reddit](#reddit)
+  - [Social Media](#social)
+- [Equipment](#equipment)
+  - [Accessories](#accessories)
+  - [Bowls](#bowls)
+  - [Whisks](#whisks)
+- [Learning](#learning)
+  - [Books](#books)
+  - [Videos](#videos)
+  - [Websites](#websites)
+- [Preparation](#preparation)
+  - [Modern](#modern)
+  - [Traditional](#traditional)
+- [Shops](#shops)
+  - [Marketplaces](#marketplaces)
+  - [Retailers](#retailers)
 
 ## Legend
 
@@ -469,7 +454,7 @@ Where to buy matcha (retailers and marketplaces)
 Multi-seller platforms
 
 - [Amazon Matcha](https://www.amazon.com/s?k=matcha+powder) 🛒 - Multi-seller matcha marketplace
-- [Best Matcha](https://best-matcha.com) 🛒 - The only specialized matcha marketplace
+- [Best Matcha](https://best-matcha.com) 🛒 - Specialized matcha marketplace
 - [eBay Matcha](https://www.ebay.com/sch/i.html?_nkw=matcha) 🛒 - Auction and fixed-price matcha
 - [Global Tea Auction](https://www.globalteaauction.com) 🛒 - Worldwide tea auction platform connecting buyers and sellers
 - [Rakuten](https://www.rakuten.co.jp/) 🛒 - Japanese marketplace
@@ -547,7 +532,7 @@ Either it hasn't been submitted yet, or it didn't meet our quality criteria. If 
 
 ### How often is this list updated?
 
-The list is community-maintained and updated whenever PRs are merged. Check the [commit history](https://github.com/username/awesome-matcha/commits) for recent changes.
+The list is community-maintained and updated whenever PRs are merged. Check the [commit history](https://github.com/joachimBrindeau/matcha-awesome-list/commits) for recent changes.
 
 ### What do the icons mean?
 
@@ -555,7 +540,7 @@ Icons indicate the resource's category at a glance. See the [Legend](#legend) se
 
 ### I found a broken link. What should I do?
 
-Please [open an issue](https://github.com/username/awesome-matcha/issues) or submit a PR to remove/update the broken link. We appreciate help keeping the list current!
+Please [open an issue](https://github.com/joachimBrindeau/matcha-awesome-list/issues) or submit a PR to remove/update the broken link. We appreciate help keeping the list current!
 
 </details>
 
