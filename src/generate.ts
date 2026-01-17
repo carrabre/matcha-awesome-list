@@ -1,7 +1,18 @@
 import { readFileSync, writeFileSync } from "fs";
-import { eq, isNull } from "drizzle-orm";
+import { execSync } from "child_process";
+import { eq, isNull, isNotNull } from "drizzle-orm";
 import { db } from "../db/index.js";
 import { tags, resources, tagResources } from "../db/schema.js";
+
+function getRepoSlug(): string {
+  try {
+    const remote = execSync("git remote get-url origin", { encoding: "utf-8" }).trim();
+    const match = remote.match(/github\.com[:/](.+?)(?:\.git)?$/);
+    return match ? match[1] : "username/awesome-matcha";
+  } catch {
+    return "username/awesome-matcha";
+  }
+}
 
 type Tag = typeof tags.$inferSelect;
 type Resource = typeof resources.$inferSelect;
@@ -43,6 +54,23 @@ function generateToc(nodes: TreeNode[], depth = 0): string {
     .join("\n");
 }
 
+function generateLegend(): string {
+  const iconTags = db.select().from(tags).where(isNotNull(tags.icon)).all();
+  if (iconTags.length === 0) return "";
+  const rows = iconTags.map((t) => `| ${t.icon} | ${t.label} |`).join("\n");
+  return `| Icon | Meaning |\n|:----:|---------|\n${rows}`;
+}
+
+function getResourceIcons(resourceId: string): string[] {
+  const resourceTags = db
+    .select({ icon: tags.icon })
+    .from(tagResources)
+    .innerJoin(tags, eq(tagResources.tagId, tags.id))
+    .where(eq(tagResources.resourceId, resourceId))
+    .all();
+  return resourceTags.map((t) => t.icon).filter((icon): icon is string => icon !== null);
+}
+
 function renderContent(nodes: TreeNode[], depth = 2): string {
   return nodes
     .map((node) => {
@@ -56,8 +84,10 @@ function renderContent(nodes: TreeNode[], depth = 2): string {
       if (node.resources.length > 0) {
         lines.push("");
         node.resources.forEach((r) => {
+          const icons = getResourceIcons(r.id);
+          const iconStr = icons.length > 0 ? ` ${icons.join(" ")}` : "";
           const desc = r.description ? ` - ${r.description}` : "";
-          lines.push(`- [${r.label}](${r.url})${desc}`);
+          lines.push(`- [${r.label}](${r.url})${iconStr}${desc}`);
         });
       }
 
@@ -74,15 +104,19 @@ function renderContent(nodes: TreeNode[], depth = 2): string {
 function main() {
   const tree = buildTree(null);
   const toc = generateToc(tree);
+  const legend = generateLegend();
   const content = renderContent(tree);
+  const repo = getRepoSlug();
 
   const template = readFileSync("template.md", "utf-8");
   const readme = template
+    .replace(/\{\{REPO\}\}/g, repo)
     .replace("{{TOC}}", toc)
+    .replace("{{LEGEND}}", legend)
     .replace("{{RESOURCES}}", content);
 
   writeFileSync("README.md", readme);
-  console.log("README.md generated");
+  console.log(`README.md generated (repo: ${repo})`);
 }
 
 main();

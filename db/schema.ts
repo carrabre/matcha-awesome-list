@@ -6,6 +6,7 @@ export const tags = sqliteTable("tags", {
   slug: text("slug").notNull().unique(),
   label: text("label").notNull(),
   description: text("description"),
+  icon: text("icon"),
   parentId: text("parent_id").references((): AnySQLiteColumn => tags.id),
 });
 
@@ -14,7 +15,7 @@ export const resources = sqliteTable("resources", {
   slug: text("slug").notNull().unique(),
   label: text("label").notNull(),
   description: text("description"),
-  url: text("url").notNull(),
+  url: text("url").notNull().unique(),
 });
 
 export const tagResources = sqliteTable("tag_resources", {

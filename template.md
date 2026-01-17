@@ -18,16 +18,7 @@ Matcha is a finely ground powder made from specially grown and processed green t
 
 ## Legend
 
-| Icon | Meaning |
-|:----:|---------|
-| 🇯🇵 | Japan-based company |
-| 🌍 | Ships internationally |
-| ✨ | Ceremonial grade available |
-| 🍃 | Organic certified |
-| 📦 | Wholesale/bulk options |
-| 🆓 | Free shipping threshold |
-| 📚 | Educational content |
-| 🛠️ | Tools & accessories |
+{{LEGEND}}
 
 ---
 
@@ -62,9 +53,9 @@ A typical serving (1g) contains approximately 30-35mg of caffeine. The L-theanin
 
 Discover more awesome resources in related domains.
 
-- [Awesome Tea](https://github.com/topics/awesome-tea) - General tea resources
-- [Awesome Japan](https://github.com/jaywcjlove/awesome-mac) - Japanese culture and products
-- [Awesome Health](https://github.com/kakoni/awesome-healthcare) - Health and wellness resources
+- [Awesome Japan](https://github.com/jaywcjlove/awesome-japan) - Japanese culture, travel, and resources
+- [Awesome Food](https://github.com/jzarca01/awesome-food) - Food-related resources and APIs
+- [Awesome Nutrition](https://github.com/keshavgbpec/awesome-nutrition) - Health and nutrition resources
 
 ---
 
