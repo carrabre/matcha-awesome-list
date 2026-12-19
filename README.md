@@ -394,13 +394,13 @@ Blogs and websites covering matcha
 - [O-CHA NET](https://www.o-cha.net/english/) 🌐 - World Green Tea Association portal with tea encyclopedia
 - [OCHATIMES](https://ochatimes.com/en/) 🌐 - Japanese tea culture magazine featuring Shizuoka farms
 - [Perfect Daily Grind](https://perfectdailygrind.com/tag/matcha) 🌐 - Coffee/tea publication
+- [Prefectures Japanese Tea Tools Hub](https://www.prefecturestea.com/japanese-tea-tools) 📚 - 13 free matcha/brew/caffeine calculators, daily quizzes, zero-tracking embeds, and CC-BY-4.0 datasets.
 - [Serious Eats Matcha Guide](https://www.seriouseats.com/what-is-matcha-green-tea) 🌐 - Comprehensive matcha guide
 - [T Ching](https://www.tching.com/tag/matcha) 🌐 - Tea culture articles
 - [The Basics of Uji Tea: 800 Years of History](https://www.kyototourism.org/en/column/18050/) 🌐 - Official Kyoto tourism resource on Uji tradition
 - [Therapeutic Potential of Matcha Tea](https://pmc.ncbi.nlm.nih.gov/articles/PMC9792400/) 🌐 🍃 - Peer-reviewed critical review of human and animal studies
 - [Uji Tea World Heritage](https://ujicha.kyoto/en/) 🌐 - Official Uji tea UNESCO World Heritage initiative
 - [What is Uji Matcha?](https://matchadirect.kyoto/blogs/matcha-101/what-is-uji-matcha) 🌐 🍃 - Geographic designation and production areas
-
 ## Matcha Specialist
 
 Exclusively focused on matcha
